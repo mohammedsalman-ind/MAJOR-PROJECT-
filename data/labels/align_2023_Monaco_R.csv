@@ -1,0 +1,485 @@
+video_time_s,text,lap_read,countdown_s,is_replay,exact,session_time_s,lap_kept,usable,W_smooth,state,band
+0.0,,,,False,False,,False,False,,,
+1.0,,,,False,False,,False,False,,,
+2.0,,,,False,False,,False,False,,,
+3.0,,,,False,False,,False,False,,,
+4.0,LEX,,,False,False,,False,False,,,
+5.0,,,,False,False,,False,False,,,
+6.0,,,,False,False,,False,False,,,
+7.0,,,,False,False,,False,False,,,
+8.0,,,,False,False,,False,False,,,
+9.0,LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+10.0,LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+11.0,LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+12.0,LAP 1/78 Mce,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+13.0,LAP 1/78 C,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+14.0,LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+15.0,LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+16.0,LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+17.0,LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+18.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+19.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+20.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+21.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+22.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+23.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+24.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+25.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+26.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+27.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+28.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+29.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+30.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+31.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+32.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+33.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+34.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+35.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+36.0,RACE LAP 1/78 AIRWAY,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+37.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+38.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+39.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+40.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+41.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+42.0,RACE LAP 1/78,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+43.0,RACE LAP 1178 YELLOW FLAG,11.0,,False,True,,False,False,,,
+44.0,RACE LAP 1/78 YELLOW FLAG,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+45.0,RACE N LAP 1/78 GREEN FLAG N,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+46.0,RACE LAP 1/78 GREEN FLAG,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+47.0,RACE LAP 1/78 GREEN FLAG,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+48.0,RACE LAP 1/78 GREEN FLAG,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+49.0,OAV RACE LAP 1/78 GREEN FLAG,1.0,,False,False,3765.1925,True,True,0.0,dry,dry
+50.0,,,,False,False,,False,False,,,
+51.0,RFPLAY,,,False,False,,False,False,,,
+52.0,RFPLAY,,,False,False,,False,False,,,
+53.0,REPLAY,,,True,False,,False,False,,,
+54.0,REPLAY,,,True,False,,False,False,,,
+55.0,REPLAY,,,True,False,,False,False,,,
+56.0,REPLAY,,,True,False,,False,False,,,
+57.0,REPLAY,,,True,False,,False,False,,,
+58.0,REPLAY,,,True,False,,False,False,,,
+59.0,REPLAY,,,True,False,,False,False,,,
+60.0,REPLAY,,,True,False,,False,False,,,
+61.0,REPLAY,,,True,False,,False,False,,,
+62.0,REPLAY,,,True,False,,False,False,,,
+63.0,REPLAY #Monzcoc #Monacog?,,,True,False,,False,False,,,
+64.0,REPLAY #Monaco,,,True,False,,False,False,,,
+65.0,REPLAY #Monacoc,,,True,False,,False,False,,,
+66.0,REPLAY,,,True,False,,False,False,,,
+67.0,REPLAY TAR WAVS,,,True,False,,False,False,,,
+68.0,REPLAY 0,,,True,False,,False,False,,,
+69.0,REPLAY,,,True,False,,False,False,,,
+70.0,REPLAY TMC Nizrd,,,True,False,,False,False,,,
+71.0,REPLAY,,,True,False,,False,False,,,
+72.0,,,,False,False,,False,False,,,
+73.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+74.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+75.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+76.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+77.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+78.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+79.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+80.0,LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+81.0,LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+82.0,LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+83.0,LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+84.0,LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+85.0,LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+86.0,LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+87.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+88.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+89.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+90.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+91.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+92.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+93.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+94.0,RACE LAP 11/78,11.0,,False,False,4547.238,True,True,0.0,dry,dry
+95.0,,,,False,False,,False,False,,,
+96.0,REPLAY,,,True,False,,False,False,,,
+97.0,REPLAY,,,True,False,,False,False,,,
+98.0,REPLAY,,,True,False,,False,False,,,
+99.0,REPLAY,,,True,False,,False,False,,,
+100.0,REPLAY,,,True,False,,False,False,,,
+101.0,REPLAY TAq,,,True,False,,False,False,,,
+102.0,REPLAY,,,True,False,,False,False,,,
+103.0,REPLAY,,,True,False,,False,False,,,
+104.0,REPLAY,,,True,False,,False,False,,,
+105.0,REPLAY,,,True,False,,False,False,,,
+106.0,,,,False,False,,False,False,,,
+107.0,RACE LAP 17178,17.0,,False,True,5009.492,True,True,0.0,dry,dry
+108.0,RACE LAP 17178,17.0,,False,True,5009.492,True,True,0.0,dry,dry
+109.0,RACE LAP 17178,17.0,,False,True,5009.492,True,True,0.0,dry,dry
+110.0,RACE LAP 17178,17.0,,False,True,5009.492,True,True,0.0,dry,dry
+111.0,RACE LAP 17178,17.0,,False,True,5009.492,True,True,0.0,dry,dry
+112.0,RACE LAP 17178 0,17.0,,False,True,5009.492,True,True,0.0,dry,dry
+113.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+114.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+115.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+116.0,"RACE LAP 18178 AIRV QATAR ,",18.0,,False,True,5086.278,True,True,0.0,dry,dry
+117.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+118.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+119.0,RACE LAP 18178 A(,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+120.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+121.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+122.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+123.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+124.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+125.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+126.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+127.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+128.0,RACE M LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+129.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+130.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+131.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+132.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+133.0,RACE LAP 18178,18.0,,False,True,5086.278,True,True,0.0,dry,dry
+134.0,RACE,,,False,False,,False,False,,,
+135.0,RACE LAP 33178,33.0,,False,True,6248.15,True,True,0.0,dry,dry
+136.0,RACE LAP 33178,33.0,,False,True,6248.15,True,True,0.0,dry,dry
+137.0,RACE LAP 33178,33.0,,False,True,6248.15,True,True,0.0,dry,dry
+138.0,RACE LAP 33178,33.0,,False,True,6248.15,True,True,0.0,dry,dry
+139.0,RACE LAP 33178 Fite,33.0,,False,True,6248.15,True,True,0.0,dry,dry
+140.0,RACE LAP 33178,33.0,,False,True,6248.15,True,True,0.0,dry,dry
+141.0,RACE LAP 33178,33.0,,False,True,6248.15,True,True,0.0,dry,dry
+142.0,RACE LAP 33178,33.0,,False,True,6248.15,True,True,0.0,dry,dry
+143.0,RACE LAP 33178,33.0,,False,True,6248.15,True,True,0.0,dry,dry
+144.0,RACE LAP 33178,33.0,,False,True,6248.15,True,True,0.0,dry,dry
+145.0,RACE LAP 33178,33.0,,False,True,6248.15,True,True,0.0,dry,dry
+146.0,RACE LAP 33178,33.0,,False,True,6248.15,True,True,0.0,dry,dry
+147.0,RACE LAP 33178,33.0,,False,True,6248.15,True,True,0.0,dry,dry
+148.0,,,,False,False,,False,False,,,
+149.0,REPLAY,,,True,False,,False,False,,,
+150.0,RFPLAY,,,False,False,,False,False,,,
+151.0,REPLAY,,,True,False,,False,False,,,
+152.0,REPLAY,,,True,False,,False,False,,,
+153.0,REPLAY 00 Doineken,,,True,False,,False,False,,,
+154.0,REPLAY,,,True,False,,False,False,,,
+155.0,REPLAY,,,True,False,,False,False,,,
+156.0,REPLAY,,,True,False,,False,False,,,
+157.0,REPLAY,,,True,False,,False,False,,,
+158.0,REPLAY,,,True,False,,False,False,,,
+159.0,REPLAY,,,True,False,,False,False,,,
+160.0,REPLAY Heineke,,,True,False,,False,False,,,
+161.0,REPLAY,,,True,False,,False,False,,,
+162.0,REPLAY,,,True,False,,False,False,,,
+163.0,REPLAY,,,True,False,,False,False,,,
+164.0,REPLAY,,,True,False,,False,False,,,
+165.0,REPLAY,,,True,False,,False,False,,,
+166.0,REPLAY,,,True,False,,False,False,,,
+167.0,REPLAY,,,True,False,,False,False,,,
+168.0,REPLAY,,,True,False,,False,False,,,
+169.0,REPLAY,,,True,False,,False,False,,,
+170.0,,,,False,False,,False,False,,,
+171.0,0 RACE FASTEST SL LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+172.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+173.0,SECTOR 1 RACE 19.760 HAI LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+174.0,SECTOR 1 RACE 19.760 HAI LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+175.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+176.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+177.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+178.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+179.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+180.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+181.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+182.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+183.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+184.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+185.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+186.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+187.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+188.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+189.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+190.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+191.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+192.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+193.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+194.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+195.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+196.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+197.0,RACE Fia LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+198.0,RACE (a LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+199.0,RACE Gia LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+200.0,RACE Fia LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+201.0,RACE (ia LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+202.0,RACE (ia LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+203.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+204.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+205.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+206.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+207.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+208.0,RACE LAP 34178,34.0,,False,True,6326.645,True,True,0.0,dry,dry
+209.0,,,,False,False,,False,False,,,
+210.0,REPLAY,,,True,False,,False,False,,,
+211.0,REPLAY,,,True,False,,False,False,,,
+212.0,REPLAY,,,True,False,,False,False,,,
+213.0,REPLAY,,,True,False,,False,False,,,
+214.0,REPPLAY,,,False,False,,False,False,,,
+215.0,REPLAY,,,True,False,,False,False,,,
+216.0,REPLAY,,,True,False,,False,False,,,
+217.0,REPLAY,,,True,False,,False,False,,,
+218.0,REPLAY,,,True,False,,False,False,,,
+219.0,REPLAY,,,True,False,,False,False,,,
+220.0,REPLAY,,,True,False,,False,False,,,
+221.0,REPLAY,,,True,False,,False,False,,,
+222.0,REPLAY,,,True,False,,False,False,,,
+223.0,REPLAY,,,True,False,,False,False,,,
+224.0,REPLAY,,,True,False,,False,False,,,
+225.0,REPLAY,,,True,False,,False,False,,,
+226.0,,,,False,False,,False,False,,,
+227.0,RACE LAP 48178 PIT Stops,48.0,,False,True,7407.0845,True,True,0.0,dry,dry
+228.0,RACE LAP 48178,48.0,,False,True,7407.0845,True,True,0.0,dry,dry
+229.0,RACE LAP 48178 PM Stops,48.0,,False,True,7407.0845,True,True,0.0,dry,dry
+230.0,RACE LAP 48178 PM Stops,48.0,,False,True,7407.0845,True,True,0.0,dry,dry
+231.0,RACE LAP 48178 PIT StopS,48.0,,False,True,7407.0845,True,True,0.0,dry,dry
+232.0,,,,False,False,,False,False,,,
+233.0,RACE LAP 52178,52.0,,False,True,7719.809,True,True,0.0,dry,dry
+234.0,RACE LAP 52178,52.0,,False,True,7719.809,True,True,0.0,dry,dry
+235.0,RACE LAP 52178,52.0,,False,True,7719.809,True,True,0.0,dry,dry
+236.0,RACE LAP 52178 aws,52.0,,False,True,7719.809,True,True,0.0,dry,dry
+237.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+238.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+239.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+240.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+241.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+242.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+243.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+244.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+245.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+246.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+247.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+248.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+249.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+250.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+251.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+252.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+253.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+254.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+255.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+256.0,,,,False,False,,False,False,,,
+257.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+258.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+259.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+260.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+261.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+262.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+263.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+264.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+265.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+266.0,RACE LAP 53178,53.0,,False,True,7806.7915,True,True,0.0462874456881968,wetting,dry
+267.0,RACE LAP 54178,54.0,,False,True,7901.224,True,True,0.1225987182150407,wetting,dry
+268.0,RACE LAP 54178,54.0,,False,True,7901.224,True,True,0.1225987182150407,wetting,dry
+269.0,1 6 RACE LAP 54178 Jnc,54.0,,False,True,7901.224,True,True,0.1225987182150407,wetting,dry
+270.0,RACE LAP 54178,54.0,,False,True,7901.224,True,True,0.1225987182150407,wetting,dry
+271.0,RACE LAP 54178,54.0,,False,True,7901.224,True,True,0.1225987182150407,wetting,dry
+272.0,RACE LAP 54178,54.0,,False,True,7901.224,True,True,0.1225987182150407,wetting,dry
+273.0,RACE LAP 54178,54.0,,False,True,7901.224,True,True,0.1225987182150407,wetting,dry
+274.0,RACE LAP 54178,54.0,,False,True,7901.224,True,True,0.1225987182150407,wetting,dry
+275.0,RACE LAP 54178,54.0,,False,True,7901.224,True,True,0.1225987182150407,wetting,dry
+276.0,RACE LAP 54178,54.0,,False,True,7901.224,True,True,0.1225987182150407,wetting,dry
+277.0,RACE LAP 54178,54.0,,False,True,7901.224,True,True,0.1225987182150407,wetting,dry
+278.0,RACE LAP 54178,54.0,,False,True,7901.224,True,True,0.1225987182150407,wetting,dry
+279.0,RAC,,,False,False,,False,False,,,
+280.0,RACE LAP 55178 CURRENT TYRES,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+281.0,RACE LAP 55178 CURRENT TYRES,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+282.0,RACE LAP 55178 CURRENT TYRES,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+283.0,RACE LAP 55178 J,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+284.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+285.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+286.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+287.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+288.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+289.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+290.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+291.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+292.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+293.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+294.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+295.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+296.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+297.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+298.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+299.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+300.0,RACE LAP 55178 @s,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+301.0,RACE LAP 55178 CURRENTTYRES,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+302.0,RACE LAP 55178 CUPRENT TYRES,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+303.0,RACE LAP 55178 CURRENT TYRES,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+304.0,RACE LAP 55178 CUPRENT TYRES,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+305.0,RACE LAP 55178 CUPRENT TYRES,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+306.0,,,,False,False,,False,False,,,
+307.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+308.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+309.0,RACE LAP 55178 GREEN FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+310.0,RACE LAP 55178,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+311.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+312.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+313.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+314.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+315.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+316.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+317.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+318.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+319.0,,,,False,False,,False,False,,,
+320.0,REPLAY,,,True,False,,False,False,,,
+321.0,REPLAY,,,True,False,,False,False,,,
+322.0,REPLAY,,,True,False,,False,False,,,
+323.0,REPLAY,,,True,False,,False,False,,,
+324.0,REPLAY,,,True,False,,False,False,,,
+325.0,REPLAY,,,True,False,,False,False,,,
+326.0,REPLAY,,,True,False,,False,False,,,
+327.0,REPLAY,,,True,False,,False,False,,,
+328.0,REPLAY,,,True,False,,False,False,,,
+329.0,REPLAY,,,True,False,,False,False,,,
+330.0,REPLAY,,,True,False,,False,False,,,
+331.0,REPLAY,,,True,False,,False,False,,,
+332.0,REPLAY,,,True,False,,False,False,,,
+333.0,REPLAY IC,,,True,False,,False,False,,,
+334.0,REPLAY,,,True,False,,False,False,,,
+335.0,REPLAY,,,True,False,,False,False,,,
+336.0,,,,False,False,,False,False,,,
+337.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+338.0,RACE LAP 55178 GREER Fl,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+339.0,RACE LAP 55178 GREEN FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+340.0,RACE LAP 55178 GREEN FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+341.0,RACE LAP 55178 GREEN FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+342.0,RACE LAP 55178 GREEN FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+343.0,RACE LAP 55178 GREEN FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+344.0,RACE LAP 55178 GREEN FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+345.0,00 RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+346.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+347.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+348.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+349.0,RACE LAP 55178 YELLOW FLAG,55.0,,False,True,8015.9805,True,True,0.3332812179079237,wetting,damp
+350.0,REPLAY LAP 55,,,True,False,,False,False,,,
+351.0,REPLAY LAP 55,,,True,False,,False,False,,,
+352.0,REPLAY LAP 55,,,True,False,,False,False,,,
+353.0,REPLAY LAP 55,,,True,False,,False,False,,,
+354.0,REPLAY LAP 55,,,True,False,,False,False,,,
+355.0,REPLAY LAP 55,,,True,False,,False,False,,,
+356.0,REPLAY LAP 55,,,True,False,,False,False,,,
+357.0,REPLAY LAP 55,,,True,False,,False,False,,,
+358.0,REPLAY LAP 55,,,True,False,,False,False,,,
+359.0,REPLAY LAP 55,,,True,False,,False,False,,,
+360.0,REPLAY LAP 55,,,True,False,,False,False,,,
+361.0,REPLAY LAP 55,,,True,False,,False,False,,,
+362.0,,,,False,False,,False,False,,,
+363.0,RACE LAP 56178 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+364.0,RACE LAP 56178 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+365.0,RACE LAP 56178 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+366.0,RACE LAP 56178 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+367.0,RACE LAP 56178 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+368.0,RACE LAP 56178 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+369.0,LAP 56178 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+370.0,RACE LAP 56178 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+371.0,RACE LAP 56178 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+372.0,RACE LAP 56178 24 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+373.0,RACE LAP 56178 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+374.0,RACE LAP 56178 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+375.0,RACE LAP 56178 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+376.0,RACE LAP 56178 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+377.0,Ibrembo RACE LAP 56178 YELLOW FLAG,56.0,,False,True,8134.3295,True,True,0.4692002873262182,wetting,damp
+378.0,,,,False,False,,False,False,,,
+379.0,REPLAY,,,True,False,,False,False,,,
+380.0,REPLAY,,,True,False,,False,False,,,
+381.0,REPLAY,,,True,False,,False,False,,,
+382.0,REPLAY,,,True,False,,False,False,,,
+383.0,REPLAY,,,True,False,,False,False,,,
+384.0,REPLAY,,,True,False,,False,False,,,
+385.0,REPLAY,,,True,False,,False,False,,,
+386.0,REPLAY,,,True,False,,False,False,,,
+387.0,REPLAY,,,True,False,,False,False,,,
+388.0,REPLAY,,,True,False,,False,False,,,
+389.0,REPLAY,,,True,False,,False,False,,,
+390.0,REPLAY,,,True,False,,False,False,,,
+391.0,REPLAY,,,True,False,,False,False,,,
+392.0,REPLAY,,,True,False,,False,False,,,
+393.0,REPLAY,,,True,False,,False,False,,,
+394.0,REPLAY,,,True,False,,False,False,,,
+395.0,REPLAY,,,True,False,,False,False,,,
+396.0,REPLAY,,,True,False,,False,False,,,
+397.0,REPLAY,,,True,False,,False,False,,,
+398.0,REPLAY,,,True,False,,False,False,,,
+399.0,REPLAY SC,,,True,False,,False,False,,,
+400.0,REPLAY,,,True,False,,False,False,,,
+401.0,REPLAY,,,True,False,,False,False,,,
+402.0,REPLAY,,,True,False,,False,False,,,
+403.0,REPLAY,,,True,False,,False,False,,,
+404.0,REPLAY,,,True,False,,False,False,,,
+405.0,REPLAY,,,True,False,,False,False,,,
+406.0,REPLAY,,,True,False,,False,False,,,
+407.0,REPLAY,,,True,False,,False,False,,,
+408.0,REPLAY,,,True,False,,False,False,,,
+409.0,REPLAY,,,True,False,,False,False,,,
+410.0,REPLAY,,,True,False,,False,False,,,
+411.0,REPLAY 0 Qataf,,,True,False,,False,False,,,
+412.0,REPLAY QatarA QATAR |,,,True,False,,False,False,,,
+413.0,REPLAY,,,True,False,,False,False,,,
+414.0,REPLAY,,,True,False,,False,False,,,
+415.0,,,,False,False,,False,False,,,
+416.0,REPLAY,,,True,False,,False,False,,,
+417.0,REPLAY,,,True,False,,False,False,,,
+418.0,REPLAY,,,True,False,,False,False,,,
+419.0,REPLAY,,,True,False,,False,False,,,
+420.0,REPLAY,,,True,False,,False,False,,,
+421.0,REPLAY,,,True,False,,False,False,,,
+422.0,REPLAY,,,True,False,,False,False,,,
+423.0,REPLAY,,,True,False,,False,False,,,
+424.0,REPLAY,,,True,False,,False,False,,,
+425.0,REPLAY,,,True,False,,False,False,,,
+426.0,REPLAY,,,True,False,,False,False,,,
+427.0,REPLAY,,,True,False,,False,False,,,
+428.0,REPLAY,,,True,False,,False,False,,,
+429.0,RAC,,,False,False,,False,False,,,
+430.0,RACE LAP 69178,69.0,,False,True,9420.6195,True,True,0.5789473684210217,damp,damp
+431.0,RACE LAP 69178,69.0,,False,True,9420.6195,True,True,0.5789473684210217,damp,damp
+432.0,RACE R LAP 69178,69.0,,False,True,9420.6195,True,True,0.5789473684210217,damp,damp
+433.0,RACE LAP 69178,69.0,,False,True,9420.6195,True,True,0.5789473684210217,damp,damp
+434.0,RACE LAP 69178,69.0,,False,True,9420.6195,True,True,0.5789473684210217,damp,damp
+435.0,RACE LAP 69178,69.0,,False,True,9420.6195,True,True,0.5789473684210217,damp,damp
+436.0,RACE LAP 69178,69.0,,False,True,9420.6195,True,True,0.5789473684210217,damp,damp
+437.0,RAC,,,False,False,,False,False,,,
+438.0,RACE LAP 78178,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+439.0,RACE LAP 78178,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+440.0,RACE LAP 78178,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+441.0,RACE LAP 78178,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+442.0,RACE LAP 78178,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+443.0,RACE LAP 78178,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+444.0,Oc RACE LAP 78178,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+445.0,RACE LAP 78178,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+446.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+447.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+448.0,RACE LEX LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+449.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+450.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+451.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+452.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+453.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+454.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+455.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+456.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+457.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+458.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+459.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+460.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+461.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+462.0,RACE LAP 78178 VERSTAPPEN,78.0,,False,True,10252.1815,True,True,,unknown,unknown
+463.0,,,,False,False,,False,False,,,
+464.0,,,,False,False,,False,False,,,
+465.0,,,,False,False,,False,False,,,
+466.0,,,,False,False,,False,False,,,
+467.0,,,,False,False,,False,False,,,
+468.0,,,,False,False,,False,False,,,
+469.0,,,,False,False,,False,False,,,
+470.0,,,,False,False,,False,False,,,
+471.0,(ia FIA Formulal World Championshipr,,,False,False,,False,False,,,
+472.0,(Fia FIA Formulal World Championshipu,,,False,False,,False,False,,,
+473.0,(Fia FIA Formulal World Championshipu,,,False,False,,False,False,,,
+474.0,,,,False,False,,False,False,,,
+475.0,,,,False,False,,False,False,,,
+476.0,,,,False,False,,False,False,,,
+477.0,,,,False,False,,False,False,,,
+478.0,,,,False,False,,False,False,,,
+479.0,,,,False,False,,False,False,,,
+480.0,,,,False,False,,False,False,,,
+481.0,,,,False,False,,False,False,,,
+482.0,,,,False,False,,False,False,,,
+483.0,,,,False,False,,False,False,,,

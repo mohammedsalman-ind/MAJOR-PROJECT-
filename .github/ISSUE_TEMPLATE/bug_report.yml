@@ -1,0 +1,72 @@
+name: Bug report
+description: Something produced a wrong or missing answer
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before filing: several behaviours that look like bugs are documented
+        design decisions. Worth a glance at `SECURITY.md` (no auth, no accounts)
+        and `WHATS_LEFT.md` §1 (why no trend is claimed across a cut).
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you expected, and what you got instead.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: source
+    attributes:
+      label: What was analysed
+      options:
+        - A bundled race from the gallery
+        - An uploaded video
+        - Neither — the app itself misbehaved
+    validations:
+      required: true
+
+  - type: input
+    id: tag
+    attributes:
+      label: Race tag
+      description: e.g. `2021_Belgian_R`. Leave blank for an upload.
+      placeholder: 2019_German_R
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      description: |
+        Uploads default to `raw` on purpose — edited highlights have no real
+        timeline, so no trend or tyre call is claimed for them.
+      options: [temporal, raw, not sure]
+
+  - type: dropdown
+    id: frames
+    attributes:
+      label: Did you have `data/frames/` locally?
+      description: |
+        Without it the app runs from cached embeddings, which is the normal
+        state of a public deployment. It changes what the frame replay can show.
+      options: ["Yes", "No", "Not sure"]
+
+  - type: textarea
+    id: numbers
+    attributes:
+      label: What the app reported
+      description: |
+        Paste the state, W, tyre call, and anything from the "Caveats on this
+        run" panel. If the API is reachable, `GET /model` output helps too.
+      render: text
+
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Python version, and whether torch sees a GPU.
+      placeholder: |
+        Windows 11, Python 3.11, torch 2.13.0+cpu
+      render: text

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Known limitations and open work
+    url: https://github.com/Naman-27072004/GP/blob/main/WHATS_LEFT.md
+    about: Wet blindness, the untested state-machine join, and what is already planned.
+  - name: Engineering log
+    url: https://github.com/Naman-27072004/GP/blob/main/CONTEXT.md
+    about: Every decision and measurement, including experiments that failed.

@@ -1,0 +1,53 @@
+SCOPE OF THIS LICENCE
+=====================
+
+The MIT licence below covers the SOURCE CODE in this repository: everything
+under backend/, frontend/, model/ and scripts/, plus the documentation.
+
+It does NOT cover, because they are not ours to license:
+
+  * Formula 1 broadcast footage, and any frames extracted from it. Copyright
+    Formula One Management. Not redistributed here -- data/raw and data/frames
+    are gitignored -- but the derived embeddings in data/features are computed
+    from it. See DATA_NOTICE below.
+
+  * Timing and tyre-compound data retrieved via FastF1, which sources Formula
+    One's live timing service. The labels in data/labels are OUR computation
+    over those facts; the underlying facts are not authored by this project.
+
+  * The RSCD dataset (https://thu-rsxd.com/rscd/), which carries its own
+    redistribution terms. Not published with this project.
+
+DATA_NOTICE
+-----------
+
+data/features holds pooled 1536-dimensional vectors, not images. Frames cannot
+be reconstructed from them. They are published for research reproducibility and
+are a derivative of copyrighted footage; treat them accordingly.
+
+Not affiliated with, endorsed by, or associated with Formula 1, the FIA, or any
+Formula 1 team.
+
+
+MIT License
+===========
+
+Copyright (c) 2026 Naman Gupta
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,36 @@
+name: Accuracy / wrong reading
+description: The model called the track wrong
+labels: [accuracy]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Read this first — it may already be the known answer.**
+
+        The model is **effectively blind to heavy rain**: MAE 0.539 on `wet`
+        frames, where it predicts 0.43 against a true 0.97. Only four races in
+        the training set ran full wets. An under-called soaking track is
+        expected behaviour, documented in `README.md` and reported on screen.
+
+        Still worth filing if: it called a **dry** track wet, the direction was
+        backwards, or the tyre call contradicted the wetness shown.
+  - type: textarea
+    id: reading
+    attributes:
+      label: What it said, and what was actually true
+    validations:
+      required: true
+  - type: input
+    id: tag
+    attributes:
+      label: Race tag
+      placeholder: 2021_Belgian_R
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: |
+        For a bundled race, the ground-truth line is on the chart — how far off
+        was it? `mae_vs_truth_track_only` in the summary excludes frames with no
+        visible track, which is usually the fairer number.
+      render: text

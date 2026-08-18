@@ -1,0 +1,29 @@
+version: 2
+
+# Grouped and monthly on purpose. This project's published accuracy figures
+# depend on specific versions of torch and transformers -- see requirements.lock
+# -- so a stream of individual bumps is noise that hides the one upgrade that
+# would actually move a number.
+updates:
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 3
+    groups:
+      python-deps:
+        patterns: ["*"]
+
+  - package-ecosystem: npm
+    directory: /frontend
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 3
+    groups:
+      frontend-deps:
+        patterns: ["*"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

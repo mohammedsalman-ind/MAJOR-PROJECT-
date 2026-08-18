@@ -1,0 +1,19 @@
+# Default owner for everything.
+*                       @Naman-27072004
+
+# TODO: add Hardik's GitHub handle here — he authored the two-stage weather
+# head, the dashboard rebuild and the 2021 Belgian audit.
+# /scripts/train_two_stage.py   @Naman-27072004 @<hardik-handle>
+# /frontend/src/               @Naman-27072004 @<hardik-handle>
+
+# The shared state machine and the tyre call: both are imported by the label
+# pipeline AND the live path, so a change here silently moves published numbers.
+/model/temporal.py      @Naman-27072004
+/model/advice.py        @Naman-27072004
+
+# The publishing scripts decide what leaves this machine. push_private.py is
+# built so it cannot create a public repo; keep it that way.
+/scripts/push_to_hub.py    @Naman-27072004
+/scripts/push_to_space.py  @Naman-27072004
+/scripts/push_private.py   @Naman-27072004
+/LICENSE                   @Naman-27072004

@@ -1,0 +1,58 @@
+[project]
+name = "weather-whiplash"
+version = "0.1.0"
+description = "Track wetness and condition state from F1 broadcast video"
+requires-python = ">=3.11"
+
+# Runtime deps live in requirements.txt (loose, for a fresh install) and
+# requirements.lock (exact, for reproducing a published number). They are not
+# duplicated here -- one list that drifts is worse than none.
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+# `backend`, `model` and `scripts` are imported as top-level packages, which is
+# why several scripts used to open with sys.path.insert. Declaring them here is
+# what makes `pip install -e .` remove the need for that.
+packages = ["backend", "backend.routers", "backend.services", "model"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+addopts = "-q"
+markers = [
+    "slow: needs the DINOv2 backbone (~330 MB); run with --runslow",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning:starlette.*",
+]
+
+[tool.ruff]
+line-length = 90
+target-version = "py311"
+exclude = [".venv", "data", "f1_cache", "frontend", "backend/static"]
+
+[tool.ruff.lint]
+# Rules that catch defects, not rules that express taste. SIM and UP were tried
+# and dropped: they flagged 8 things, none of which was a bug, and a linter that
+# reports findings you always ignore stops being read at all.
+select = [
+    "E",    # pycodestyle
+    "F",    # pyflakes -- unused imports and names
+    "I",    # import ordering
+    "B",    # bugbear: mutable defaults, loop-variable closures, silent except
+]
+ignore = [
+    "E501",   # line length is handled by the formatter, not by failing a build
+    "B008",   # FastAPI's Depends()/File() in defaults is the documented idiom
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Several scripts must adjust sys.path before importing project modules, so
+# their imports genuinely cannot all sit at the top of the file.
+# B905: several scripts zip deliberately-unequal sequences (pairwise walks,
+# label-vs-prediction joins that are filtered afterwards). The invariant is
+# enforced where it matters -- backend/services and model/ -- not blanket.
+"scripts/*.py" = ["E402", "B905"]
+"backend/tests/*.py" = ["E402"]

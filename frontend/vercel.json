@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://weather-whiplash-backend.onrender.com/:path*"
+    }
+  ]
+}

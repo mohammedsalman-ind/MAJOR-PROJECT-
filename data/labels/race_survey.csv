@@ -1,0 +1,41 @@
+tag,W_min,W_max,W_range,W_mean,run_min,states,n_laps,video,folder,needs_alignment
+2019_German_R,2.4848141237989414e-22,1.0,1.0,0.38493680828625404,103.5,"damp,dry,drying,wet,wetting",1059,2019 German Grand Prix_ Race Highlights.mp4,raw,True
+2022_Monaco_R,7.20150046032453e-67,0.975,0.975,0.24883552130789094,115.91666666666667,"dry,drying,wet",1179,Race Highlights _ 2022 Monaco Grand Prix.mp4,raw,True
+2021_EmiliaRomagna_R,4.437533684132859e-66,0.603335524154241,0.603335524154241,0.19232382037655346,122.16666666666667,"damp,dry,drying",1127,Race Highlights _ 2021 Emilia Romagna Grand Prix.mp4,raw,True
+2023_Monaco_R,0.0,0.5789473684210522,0.5789473684210522,0.19238760752849357,108.66666666666667,"damp,dry,drying,wetting",1515,Race Highlights _ 2023 Monaco Grand Prix.mp4,raw,True
+2024_Canadian_R,3.2585506891134625e-31,0.55,0.55,0.3242566102260326,105.16666666666667,"damp,dry,drying,wetting",1272,Race Highlights _ 2024 Canadian Grand Prix.mp4,raw,True
+2023_Dutch_R,0.0,0.5466757464885298,0.5466757464885298,0.24404664911991414,143.58333333333334,"damp,dry,drying,wetting",1343,Race Highlights _ 2023 Dutch Grand Prix.mp4,raw,True
+2022_EmiliaRomagna_R,1.3701528161683453e-53,0.5,0.5,0.162133575098217,91.91666666666667,"damp,dry,drying",1132,Race Highlights _ 2022 Emilia Romagna Grand Prix.mp4,raw,True
+2022_Singapore_R,3.174416269367429e-41,0.5,0.5,0.28896297960601136,122.33333333333333,"damp,dry,drying",945,Race Highlights _ 2022 Singapore Grand Prix.mp4,raw,True
+2025_Belgian_R,1.6106596145552046e-49,0.5,0.5,0.16061788617886177,85.41666666666667,"damp,dry,drying",879,Race Highlights _ 2025 Belgian Grand Prix.mp4,raw,True
+2024_British_R,0.0,0.49999999999999956,0.49999999999999956,0.1336041485581159,82.41666666666667,"damp,dry,drying,wetting",960,Race Highlights _ 2024 British Grand Prix.mp4,raw,True
+2025_British_R,5.912030210707867e-14,0.4999999999999997,0.4999999999999406,0.3794277030652099,97.16666666666667,"damp,dry,drying,wetting",825,Race Highlights _ 2025 British Grand Prix.mp4,raw,True
+2022_Japanese_R,0.5,0.9999999896731617,0.4999999896731617,0.6080454757412145,55.583333333333336,"damp,drying,wet,wetting",507,Race Highlights _ 2022 Japanese Grand Prix.mp4,raw,True
+2025_Australian_R,1.0326240488191086e-07,0.5,0.4999998967375951,0.3946835915436133,101.25,"damp,dry,drying,wetting",927,Race Highlights _ 2025 Australian Grand Prix.mp4,raw,True
+2021_Hungarian_R,1.5199627692541698e-80,0.499999097698158,0.499999097698158,0.02878143368974469,99.83333333333333,"damp,dry,drying,wetting",985,Race Highlights _ 2021 Hungarian Grand Prix.mp4,raw,True
+2021_Russian_R,0.0,0.49993114824841045,0.49993114824841045,0.04212464940339776,90.91666666666667,"damp,dry,wetting",1025,Race Highlights _ 2021 Russian Grand Prix.mp4,raw,True
+2020_Turkish_R,0.5000000000000004,0.95,0.4499999999999995,0.5726606997558974,102.41666666666667,"damp,drying,wet",1077,2020 Turkish Grand Prix_ Race Highlights.mp4,raw,True
+2018_German_R,0.0,0.14705176505955292,0.14705176505955292,0.020851523971218328,90.41666666666667,"dry,wetting",1252,2018 German Grand Prix_ Race Highlights.mp4,raw,True
+2024_SaoPaulo_R,0.5,0.6463394493789082,0.1463394493789082,0.5091227495566748,126.75,"damp,drying,wetting",1134,Race Highlights _ 2024 Sao Paulo Grand Prix.mp4,raw,True
+2021_Bahrain_R,0.0,0.0,0.0,0.0,92.08333333333333,dry,1027,Race Highlights _ 2021 Bahrain Grand Prix.mp4,raw,False
+2022_Bahrain_R,0.0,0.0,0.0,0.0,97.16666666666667,dry,1125,Race Highlights _ 2022 Bahrain Grand Prix.mp4,raw,False
+2023_AbuDhabi_R,0.0,0.0,0.0,0.0,87.08333333333333,dry,1157,Race Highlights _ 2023 Abu Dhabi Grand Prix.mp4,raw,False
+2023_Austrian_R,0.0,0.0,0.0,0.0,85.25,dry,1354,Race Highlights _ 2023 Austrian Grand Prix.mp4,raw,False
+2023_Belgian_R,0.0,0.0,0.0,0.0,82.91666666666667,dry,816,Race Highlights _ 2023 Belgian Grand Prix.mp4,raw,False
+2023_British_R,0.0,0.0,0.0,0.0,84.33333333333333,dry,971,Race Highlights _ 2023 British Grand Prix.mp4,raw,False
+2023_Canadian_R,0.0,0.0,0.0,0.0,93.66666666666667,dry,1317,Race Highlights _ 2023 Canadian Grand Prix.mp4,raw,False
+2023_Hungarian_R,0.0,0.0,0.0,0.0,98.08333333333333,dry,1252,Race Highlights _ 2023 Hungarian Grand Prix.mp4,raw,False
+2023_Japanese_R,0.0,0.0,0.0,0.0,90.91666666666667,dry,880,Race Highlights _ 2023 Japanese Grand Prix.mp4,raw,False
+2023_MexicoCity_R,0.0,0.0,0.0,0.0,101.66666666666667,dry,1282,Race Highlights _ 2023 Mexico City Grand Prix.mp4,raw,False
+2023_SaoPaulo_R,0.0,0.0,0.0,0.0,92.33333333333333,dry,1108,Race Highlights _ 2023 Sao Paulo Grand Prix.mp4,raw,False
+2023_UnitedStates_R,0.0,0.0,0.0,0.0,95.5,dry,1014,Race Highlights _ 2023 United States Grand Prix.mp4,raw,False
+2024_Australian_R,0.0,0.0,0.0,0.0,80.75,dry,998,Race Highlights _ 2024 Australian Grand Prix.mp4,raw,False
+2024_Azerbaijan_R,0.0,0.0,0.0,0.0,93.91666666666667,dry,973,Race Highlights _ 2024 Azerbaijan Grand Prix.mp4,raw,False
+2024_Chinese_R,0.0,0.0,0.0,0.0,100.83333333333333,dry,1032,Race Highlights _ 2024 Chinese Grand Prix.mp4,raw,False
+2024_EmiliaRomagna_R,0.0,0.0,0.0,0.0,85.25,dry,1238,Race Highlights _ 2024 Emilia Romagna Grand Prix.mp4,raw,False
+2024_Italian_R,0.0,0.0,0.0,0.0,74.5,dry,1008,Race Highlights _ 2024 Italian Grand Prix.mp4,raw,False
+2024_LasVegas_R,0.0,0.0,0.0,0.0,82.08333333333333,dry,938,Race Highlights _ 2024 Las Vegas Grand Prix.mp4,raw,False
+2024_Miami_R,0.0,0.0,0.0,0.0,90.58333333333333,dry,1111,Race Highlights _ 2024 Miami Grand Prix.mp4,raw,False
+2024_Qatar_R,0.0,0.0,0.0,0.0,90.66666666666667,dry,943,Race Highlights _ 2024 Qatar Grand Prix.mp4,raw,False
+2024_SaudiArabian_R,0.0,0.0,0.0,0.0,80.75,dry,901,Race Highlights _ 2024 Saudi Arabian Grand Prix.mp4,raw,False
+2024_Spanish_R,0.0,0.0,0.0,0.0,88.08333333333333,dry,1310,Race Highlights _ 2024 Spanish Grand Prix.mp4,raw,False

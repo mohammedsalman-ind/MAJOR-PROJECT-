@@ -1,0 +1,421 @@
+video_time_s,text,lap_read,countdown_s,is_replay,exact,session_time_s,lap_kept,usable,W_smooth,state,band
+0.0,,,,False,False,,False,False,,,
+1.0,,,,False,False,,False,False,,,
+2.0,,,,False,False,,False,False,,,
+3.0,,,,False,False,,False,False,,,
+4.0,,,,False,False,,False,False,,,
+5.0,,,,False,False,,False,False,,,
+6.0,,,,False,False,,False,False,,,
+7.0,,,,False,False,,False,False,,,
+8.0,7747 2,,,False,False,,False,False,,,
+9.0,LAP 1/58,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+10.0,LAP 1/58,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+11.0,LAP 1/58,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+12.0,LAP 1/58,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+13.0,LAP 1/58,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+14.0,LAP 1/58,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+15.0,LAP 1/58,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+16.0,LAP 1/58,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+17.0,1/58,,,False,False,,False,False,,,
+18.0,YELLOW FLAG SECTOR 1,,,False,False,,False,False,,,
+19.0,YELLOW FLAG SECTOR 1,,,False,False,,False,False,,,
+20.0,YELLOW FLAG SECTOR 1,,,False,False,,False,False,,,
+21.0,YELLOIN FLAG SECTOR 1,,,False,False,,False,False,,,
+22.0,LAP 1/58 SECTOR 1,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+23.0,LAP 1/58 SECTOR 1,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+24.0,LAP 1/58 SECTOR 1,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+25.0,LAP 1/58 SECTOR 1,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+26.0,LAP 1/58 Fm SECTOR 1,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+27.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+28.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+29.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+30.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+31.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+32.0,YELLOW FLAG SECTOR 2,,,False,False,,False,False,,,
+33.0,YELLOW FLAG SECTOR 2,,,False,False,,False,False,,,
+34.0,d,,,False,False,,False,False,,,
+35.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+36.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+37.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+38.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+39.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+40.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+41.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+42.0,GREEN FLAG 0 TRACK CLEAR,,,False,False,,False,False,,,
+43.0,POZO GAME AVAILABLE ICIA LAP GAME NOW 1/58,,,False,False,,False,False,,,
+44.0,YELLOW FLAG TRACK HAZARD,,,False,False,,False,False,,,
+45.0,YELLOW FLAG SECTOR 2,,,False,False,,False,False,,,
+46.0,YELLOW FLAG SECTOR 2,,,False,False,,False,False,,,
+47.0,YELLOW FLAG SECTOR 2,,,False,False,,False,False,,,
+48.0,YELLOW FLAG SECTOR 2,,,False,False,,False,False,,,
+49.0,LAP 1/58 SECTOR 2,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+50.0,1/58,,,False,False,,False,False,,,
+51.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+52.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+53.0,GREEN FLAG RO TRACK CLEAR,,,False,False,,False,False,,,
+54.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+55.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+56.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+57.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+58.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+59.0,LAP 1/58 1 STR Interval,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+60.0,LAP 1/58 1 STR Interval,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+61.0,LAP 1/58 1 STR Interval,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+62.0,LAP 1/58 1 STR Interval,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+63.0,LAP 1/58 1 STR Interval,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+64.0,LAP 1/58 1 STR Interval,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+65.0,LAP 1/58 1 STR Interval,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+66.0,LAP 1/58 1 STR Interval,1.0,,False,False,2066.384,True,True,0.95,wet,wet
+67.0,LAP 2158 1 STR Interval,21.0,,False,True,,False,False,,,
+68.0,LAP 2158 1 STR Interval,21.0,,False,True,,False,False,,,
+69.0,,,,False,False,,False,False,,,
+70.0,REPLAY,,,True,False,,False,False,,,
+71.0,REPLAY,,,True,False,,False,False,,,
+72.0,REPLAY,,,True,False,,False,False,,,
+73.0,REPLAY,,,True,False,,False,False,,,
+74.0,REPLAY,,,True,False,,False,False,,,
+75.0,REPLAY,,,True,False,,False,False,,,
+76.0,REPLAY,,,True,False,,False,False,,,
+77.0,REPLAY,,,True,False,,False,False,,,
+78.0,REPLAY,,,True,False,,False,False,,,
+79.0,REPLAY,,,True,False,,False,False,,,
+80.0,,,,False,False,,False,False,,,
+81.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+82.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+83.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+84.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+85.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+86.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+87.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+88.0,LAP 18/58 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+89.0,LAP 18/58 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+90.0,LAP 18/58 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+91.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+92.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+93.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+94.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+95.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+96.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+97.0,LAP 18/58 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+98.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+99.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+100.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+101.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+102.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+103.0,LAP 18/58 1 STR Interval,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+104.0,YELLOW FLAG SECTOR 3,,,False,False,,False,False,,,
+105.0,YELLOW FLAG SECTOR 3,,,False,False,,False,False,,,
+106.0,YELLOW FLAG SECTOR 3,,,False,False,,False,False,,,
+107.0,YELLOW FLAG SECTOR 3,,,False,False,,False,False,,,
+108.0,YELLO  FLAG SECTOR 3,,,False,False,,False,False,,,
+109.0,LAP 18/58 SECTOR 3,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+110.0,LAP 18/58 SECTOR 3,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+111.0,LAP 18/58 SECTOR 3,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+112.0,LAP 18/58 SECTOR 3,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+113.0,LAP 18/58 SECTOR 3,18.0,,False,False,3998.4785,True,True,0.5000000000024588,damp,damp
+114.0,YELLOW FLAG SECTOR 3,,,False,False,,False,False,,,
+115.0,YELLOW FLAG SECTOR 3,,,False,False,,False,False,,,
+116.0,YELLOW FLAG SECTOR 3,,,False,False,,False,False,,,
+117.0,YELLOW FLAG SECTOR 3,,,False,False,,False,False,,,
+118.0,YELLOW FLAG SECTOR 3,,,False,False,,False,False,,,
+119.0,YELLOW FLAG SECTOR 3,,,False,False,,False,False,,,
+120.0,YELLOIN FLAG SECTOR 3,,,False,False,,False,False,,,
+121.0,LAP 19/58 SECTOR 3,19.0,,False,False,4103.2660000000005,True,True,0.5000000000000808,damp,damp
+122.0,,,,False,False,,False,False,,,
+123.0,REPLAY,,,True,False,,False,False,,,
+124.0,REPLAY,,,True,False,,False,False,,,
+125.0,REPLAY,,,True,False,,False,False,,,
+126.0,REPLAY,,,True,False,,False,False,,,
+127.0,REPLAY,,,True,False,,False,False,,,
+128.0,REPLAY,,,True,False,,False,False,,,
+129.0,REPLAY,,,True,False,,False,False,,,
+130.0,,,,False,False,,False,False,,,
+131.0,REPLAY,,,True,False,,False,False,,,
+132.0,REPLAY,,,True,False,,False,False,,,
+133.0,REPLAY,,,True,False,,False,False,,,
+134.0,REPLAY,,,True,False,,False,False,,,
+135.0,REPLAY,,,True,False,,False,False,,,
+136.0,REPLAY,,,True,False,,False,False,,,
+137.0,REPLAY,,,True,False,,False,False,,,
+138.0,REPLAY,,,True,False,,False,False,,,
+139.0,REPLAY,,,True,False,,False,False,,,
+140.0,REPLAY,,,True,False,,False,False,,,
+141.0,,,,False,False,,False,False,,,
+142.0,REPLAY,,,True,False,,False,False,,,
+143.0,REPLAY,,,True,False,,False,False,,,
+144.0,REPLAY,,,True,False,,False,False,,,
+145.0,REPLAY,,,True,False,,False,False,,,
+146.0,REPLAY,,,True,False,,False,False,,,
+147.0,REPLAY,,,True,False,,False,False,,,
+148.0,REPLAY,,,True,False,,False,False,,,
+149.0,REPLAY,,,True,False,,False,False,,,
+150.0,REPLAY,,,True,False,,False,False,,,
+151.0,REPLAY,,,True,False,,False,False,,,
+152.0,REPLAY,,,True,False,,False,False,,,
+153.0,REPLAY,,,True,False,,False,False,,,
+154.0,REPLAY,,,True,False,,False,False,,,
+155.0,REPLAY,,,True,False,,False,False,,,
+156.0,LAP 32/58,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+157.0,LAP 32/58 1 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+158.0,LAP 32/58 1 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+159.0,LAP 32/58 1 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+160.0,LAP 32/58 1 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+161.0,LAP 32/58 1 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+162.0,LAP 32/58 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+163.0,LAP 32/58 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+164.0,LAP 32/58 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+165.0,LAP 32/58 1 STR Leader Inte,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+166.0,LAP 32/58 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+167.0,LAP 32/58 1 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+168.0,LAP ZC Tm 32/58 1 STR Leader FICIAL VID,,,False,False,,False,False,,,
+169.0,THE OFFICIAL VIDE LAP 32/58 1 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+170.0,LAP 32/58 1 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+171.0,LAP 32/58 1 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+172.0,LAP 32/58 1 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+173.0,LAP 32/58 1 STR Leader,32.0,,False,False,5459.796,True,True,0.5000000000000004,damp,damp
+174.0,LAP 33/58 1 STR Leader,33.0,,False,False,5563.336499999999,True,True,0.5000000000000004,damp,damp
+175.0,LAP 33/58 1 STR Leader,33.0,,False,False,5563.336499999999,True,True,0.5000000000000004,damp,damp
+176.0,LAP 33/58 1 STR Leader,33.0,,False,False,5563.336499999999,True,True,0.5000000000000004,damp,damp
+177.0,LAP 33/58 1 STR Leader,33.0,,False,False,5563.336499999999,True,True,0.5000000000000004,damp,damp
+178.0,LAP 33/58 1 STR Leader,33.0,,False,False,5563.336499999999,True,True,0.5000000000000004,damp,damp
+179.0,LAP 33/58 ROLEX 1 STR Leader,33.0,,False,False,5563.336499999999,True,True,0.5000000000000004,damp,damp
+180.0,LAP 33/58 STR Leader,33.0,,False,False,5563.336499999999,True,True,0.5000000000000004,damp,damp
+181.0,LAP 33/58 1 STR Leader,33.0,,False,False,5563.336499999999,True,True,0.5000000000000004,damp,damp
+182.0,,,,False,False,,False,False,,,
+183.0,LAP 34/58 1 STROLL,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+184.0,LAP 34/58 1 1 STROLL,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+185.0,LAP 34/58 1 1 STROLL,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+186.0,LAP 34/58 1 I STROLL,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+187.0,LAP 34/58 1 1 STROLL,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+188.0,LAP 34/58 1 1 STROLL,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+189.0,LAP 34/58 1 1 STROLL,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+190.0,LAP 34/58 1 STROLL,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+191.0,LAP 34/58 1 1 STROLL 6,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+192.0,LAP 34/58 1 STR Leader,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+193.0,LAP 34/58 1 STR Leader,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+194.0,LAP 34/58 1 STR Leader,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+195.0,LAP 34/58 STR Leader,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+196.0,LAP 34/58 STR Leader,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+197.0,LAP 34/58 STR Leader,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+198.0,LAP 34/58 1 STR Leader,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+199.0,YELLOW FLAG RE SECTOR 1,,,False,False,,False,False,,,
+200.0,YELLOW FLAG SECTOR 1,,,False,False,,False,False,,,
+201.0,YELLOW FLAG SECTOR 1,,,False,False,,False,False,,,
+202.0,LAP 34/58 SECTOR 1,34.0,,False,False,5667.432,True,True,0.5000000000000004,damp,damp
+203.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+204.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+205.0,REPLAY,,,True,False,,False,False,,,
+206.0,REPLAY,,,True,False,,False,False,,,
+207.0,REPLAY,,,True,False,,False,False,,,
+208.0,REPLAY,,,True,False,,False,False,,,
+209.0,REPLAY,,,True,False,,False,False,,,
+210.0,,,,False,False,,False,False,,,
+211.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+212.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+213.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+214.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+215.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+216.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+217.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+218.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+219.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+220.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+221.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+222.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+223.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+224.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+225.0,LAP 37/58 PIT STOPS mir,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+226.0,LAP 37/58 mira PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+227.0,C LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+228.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+229.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+230.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+231.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+232.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+233.0,LAP 37/58 PIT STOPS,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+234.0,LAP 37/58 1 PERE,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+235.0,LAP 37/58 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+236.0,LAP 37/58 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+237.0,LAP 37/58 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+238.0,LAP 37/58 1 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+239.0,LAP 37/58 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+240.0,LAP 37/58 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+241.0,T LAP 1 37/58 1 1 PEREZ,1.0,,False,False,,False,False,,,
+242.0,LAP 37/58 1 I PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+243.0,LAP 37/58 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+244.0,LAP 37/58 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+245.0,LAP 37/58 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+246.0,LAP 37/58 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+247.0,LAP 37/58 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+248.0,LAP 37/58 1 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+249.0,LAP 37/58 1 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+250.0,LAP 37/58 1 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+251.0,LAP 37/58 1 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+252.0,LAP 37/58 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+253.0,LAP 37/58 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+254.0,LAP 37/58 1 1 PEREZ,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+255.0,LAP 37/58 1 HAMILTON,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+256.0,LAP 37/58 1 HAM Leader,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+257.0,LAP 37/58 1 HAM Leader,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+258.0,LAP 37/58 1 HAM Leader,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+259.0,LAP 37/58 1 HAM Leader,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+260.0,LAP 37/58 1 HAM Leader,37.0,,False,False,5980.407499999999,True,True,0.5000000000000004,damp,damp
+261.0,Ham,,,False,False,,False,False,,,
+262.0,LAP 40158 1 HAM Interval,40.0,,False,True,6286.2595,True,True,0.5000000000000004,damp,damp
+263.0,LAP 40158 1 HAM Interval,40.0,,False,True,6286.2595,True,True,0.5000000000000004,damp,damp
+264.0,LAP 40158 1 HAM Interval,40.0,,False,True,6286.2595,True,True,0.5000000000000004,damp,damp
+265.0,LAP 40158 1 HAM Interval,40.0,,False,True,6286.2595,True,True,0.5000000000000004,damp,damp
+266.0,LAP 40/58 1 HAM Interval Ot TT,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+267.0,LAP 40/58 ROLEX 1 HAM Interval,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+268.0,LAP 40/58 1 HAM Interval,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+269.0,LAP 40/58 1 HAM Interval,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+270.0,LAP 40/58 ROLEX 1 HAM Interval,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+271.0,LAP 40/58 1 HAM Interval,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+272.0,LAP 40/58 1 HAM Interval,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+273.0,LAP 40/58 1 HAM Interval,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+274.0,LAP 40/58 1 HAM Interval,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+275.0,LAP 40/58 1 HAM Interval,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+276.0,LAP 40158 1 HAM Interval,40.0,,False,True,6286.2595,True,True,0.5000000000000004,damp,damp
+277.0,LAP 40/58 1 HAM Interval,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+278.0,LAP 40158 1 HAM Interval,40.0,,False,True,6286.2595,True,True,0.5000000000000004,damp,damp
+279.0,LAP 40/58 1 HAM Interval,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+280.0,LAP 40/58 1 HAM Interval,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+281.0,LAP 40/58 1 HAM Interval,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+282.0,LAP 40158 1 HAM Interval,40.0,,False,True,6286.2595,True,True,0.5000000000000004,damp,damp
+283.0,LAP 40/58 1 HAM Interval,40.0,,False,False,6286.2595,True,True,0.5000000000000004,damp,damp
+284.0,4l58,,,False,False,,False,False,,,
+285.0,LAP 41/58 SECTOR 1,41.0,,False,False,6386.708500000001,True,True,0.5000000000000004,damp,damp
+286.0,LAP 41/58 SECTOR 1,41.0,,False,False,6386.708500000001,True,True,0.5000000000000004,damp,damp
+287.0,LAP 41/58 SECTOR 1,41.0,,False,False,6386.708500000001,True,True,0.5000000000000004,damp,damp
+288.0,LAP 41/58 SECTOR 1,41.0,,False,False,6386.708500000001,True,True,0.5000000000000004,damp,damp
+289.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+290.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+291.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+292.0,GREEN FLAG RC TRACK CLEAR,,,False,False,,False,False,,,
+293.0,LEI GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+294.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+295.0,GREEN FLAG TRACK CLEAR,,,False,False,,False,False,,,
+296.0,LAPS TO GQ nterval,,,False,False,,False,False,,,
+297.0,LAPS 15 To Go 1 HAM Interval,,,False,False,,False,False,,,
+298.0,LAPS 15 To Go 1 HAM Interval,,,False,False,,False,False,,,
+299.0,LAPS 15 To Go 1 HAM Interval,,,False,False,,False,False,,,
+300.0,LAPS 15 To Go 1 HAM Interval,,,False,False,,False,False,,,
+301.0,LAPS 15 To Go HAM Interval,,,False,False,,False,False,,,
+302.0,LAPS 15 To Go 1 HAM Interval,,,False,False,,False,False,,,
+303.0,LAP 44158 1 HAM Interval,44.0,,False,True,6687.6224999999995,True,True,0.5000000000000004,damp,damp
+304.0,LAP 44158 1 HAM Interval,44.0,,False,True,6687.6224999999995,True,True,0.5000000000000004,damp,damp
+305.0,LAP 44158 1 HAM Interval,44.0,,False,True,6687.6224999999995,True,True,0.5000000000000004,damp,damp
+306.0,05/58 HHAMLTON,,,False,False,,False,False,,,
+307.0,LAP 45/58 1 HAMILTON,45.0,,False,False,6788.407499999999,True,True,0.5000000000000004,damp,damp
+308.0,LAP 45/58 1 HAMILTON,45.0,,False,False,6788.407499999999,True,True,0.5000000000000004,damp,damp
+309.0,LAP 45/58 1 HAMILTON,45.0,,False,False,6788.407499999999,True,True,0.5000000000000004,damp,damp
+310.0,LAP 45/58 1 HAMILTON,45.0,,False,False,6788.407499999999,True,True,0.5000000000000004,damp,damp
+311.0,LAP 45/58 1 HAMILTON,45.0,,False,False,6788.407499999999,True,True,0.5000000000000004,damp,damp
+312.0,LAP 45/58 1 HAMILTON,45.0,,False,False,6788.407499999999,True,True,0.5000000000000004,damp,damp
+313.0,LAP 45/58 1 HAMILTON,45.0,,False,False,6788.407499999999,True,True,0.5000000000000004,damp,damp
+314.0,LAP 45/58 1 HAMILTON,45.0,,False,False,6788.407499999999,True,True,0.5000000000000004,damp,damp
+315.0,LAP 45/58 1 HAMILTON,45.0,,False,False,6788.407499999999,True,True,0.5000000000000004,damp,damp
+316.0,LAP 45/58 1 HAMILTON,45.0,,False,False,6788.407499999999,True,True,0.5000000000000004,damp,damp
+317.0,LAP 45/58 1 HAMILTON,45.0,,False,False,6788.407499999999,True,True,0.5000000000000004,damp,damp
+318.0,LAP 45/58 1 HAMILTON,45.0,,False,False,6788.407499999999,True,True,0.5000000000000004,damp,damp
+319.0,,,,False,False,,False,False,,,
+320.0,LAP 56/58 1 HAM,56.0,,False,False,7896.2564999999995,True,True,0.5000000000000004,damp,damp
+321.0,LAP Cil 56/58 HAM Interval,,,False,False,,False,False,,,
+322.0,LAP 56/58 1 HAM Interval,56.0,,False,False,7896.2564999999995,True,True,0.5000000000000004,damp,damp
+323.0,LAP 56/58 HAM Interval,56.0,,False,False,7896.2564999999995,True,True,0.5000000000000004,damp,damp
+324.0,LAP 56/58 1 HAM Interval,56.0,,False,False,7896.2564999999995,True,True,0.5000000000000004,damp,damp
+325.0,LAP 56/58 1 HAM Interval,56.0,,False,False,7896.2564999999995,True,True,0.5000000000000004,damp,damp
+326.0,LAP 56/58 HAM Interval,56.0,,False,False,7896.2564999999995,True,True,0.5000000000000004,damp,damp
+327.0,LAP 56/58 1 HAM Interval,56.0,,False,False,7896.2564999999995,True,True,0.5000000000000004,damp,damp
+328.0,LAP 56/58 HAM Interval,56.0,,False,False,7896.2564999999995,True,True,0.5000000000000004,damp,damp
+329.0,LAP 56/58 1 HAM Interval,56.0,,False,False,7896.2564999999995,True,True,0.5000000000000004,damp,damp
+330.0,LAP 56/58 HAM Interval,56.0,,False,False,7896.2564999999995,True,True,0.5000000000000004,damp,damp
+331.0,LAP 56/58 1 HAM Interval,56.0,,False,False,7896.2564999999995,True,True,0.5000000000000004,damp,damp
+332.0,LAP 56/58 1 HAM Interval,56.0,,False,False,7896.2564999999995,True,True,0.5000000000000004,damp,damp
+333.0,,,,False,False,,False,False,,,
+334.0,LAP 58/58 1 HAM Interval,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+335.0,LAP 58/58 1 HAM Interval,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+336.0,LAP 58/58 1 HAM Interval,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+337.0,LAP 58/58 1 HAM Interval,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+338.0,LAP 58/58 1 HAM Interval,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+339.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+340.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+341.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+342.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+343.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+344.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+345.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+346.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+347.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+348.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+349.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+350.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+351.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+352.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+353.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+354.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+355.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+356.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+357.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+358.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+359.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+360.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+361.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+362.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+363.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+364.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+365.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+366.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+367.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+368.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+369.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+370.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+371.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+372.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+373.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+374.0,7534 LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+375.0,LAP 58/58 1 HAMILTON,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+376.0,LAP 58/58 1 HAMILTON 7,58.0,,False,False,8144.825,True,True,0.5000000000000004,damp,damp
+377.0,,,,False,False,,False,False,,,
+378.0,,,,False,False,,False,False,,,
+379.0,,,,False,False,,False,False,,,
+380.0,,,,False,False,,False,False,,,
+381.0,,,,False,False,,False,False,,,
+382.0,,,,False,False,,False,False,,,
+383.0,,,,False,False,,False,False,,,
+384.0,,,,False,False,,False,False,,,
+385.0,,,,False,False,,False,False,,,
+386.0,,,,False,False,,False,False,,,
+387.0,,,,False,False,,False,False,,,
+388.0,,,,False,False,,False,False,,,
+389.0,,,,False,False,,False,False,,,
+390.0,,,,False,False,,False,False,,,
+391.0,,,,False,False,,False,False,,,
+392.0,,,,False,False,,False,False,,,
+393.0,,,,False,False,,False,False,,,
+394.0,,,,False,False,,False,False,,,
+395.0,,,,False,False,,False,False,,,
+396.0,,,,False,False,,False,False,,,
+397.0,,,,False,False,,False,False,,,
+398.0,,,,False,False,,False,False,,,
+399.0,,,,False,False,,False,False,,,
+400.0,,,,False,False,,False,False,,,
+401.0,,,,False,False,,False,False,,,
+402.0,,,,False,False,,False,False,,,
+403.0,3,,,False,False,,False,False,,,
+404.0,,,,False,False,,False,False,,,
+405.0,,,,False,False,,False,False,,,
+406.0,,,,False,False,,False,False,,,
+407.0,,,,False,False,,False,False,,,
+408.0,,,,False,False,,False,False,,,
+409.0,,,,False,False,,False,False,,,
+410.0,,,,False,False,,False,False,,,
+411.0,,,,False,False,,False,False,,,
+412.0,,,,False,False,,False,False,,,
+413.0,,,,False,False,,False,False,,,
+414.0,,,,False,False,,False,False,,,
+415.0,,,,False,False,,False,False,,,
+416.0,,,,False,False,,False,False,,,
+417.0,,,,False,False,,False,False,,,
+418.0,,,,False,False,,False,False,,,
+419.0,,,,False,False,,False,False,,,

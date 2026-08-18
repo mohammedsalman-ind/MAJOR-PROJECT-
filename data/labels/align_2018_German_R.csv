@@ -1,0 +1,443 @@
+video_time_s,text,lap_read,countdown_s,is_replay,exact,session_time_s,lap_kept,usable,W_smooth,state,band
+0.0,,,,False,False,,False,False,,,
+1.0,,,,False,False,,False,False,,,
+2.0,,,,False,False,,False,False,,,
+3.0,,,,False,False,,False,False,,,
+4.0,,,,False,False,,False,False,,,
+5.0,,,,False,False,,False,False,,,
+6.0,LJ,,,False,False,,False,False,,,
+7.0,nirates_,,,False,False,,False,False,,,
+8.0,,,,False,False,,False,False,,,
+9.0,,,,False,False,,False,False,,,
+10.0,,,,False,False,,False,False,,,
+11.0,,,,False,False,,False,False,,,
+12.0,,,,False,False,,False,False,,,
+13.0,,,,False,False,,False,False,,,
+14.0,Flv Emira,,,False,False,,False,False,,,
+15.0,Lmirate FIV,,,False,False,,False,False,,,
+16.0,Fly Emirat,,,False,False,,False,False,,,
+17.0,,,,False,False,,False,False,,,
+18.0,,,,False,False,,False,False,,,
+19.0,,,,False,False,,False,False,,,
+20.0,,,,False,False,,False,False,,,
+21.0,,,,False,False,,False,False,,,
+22.0,,,,False,False,,False,False,,,
+23.0,,,,False,False,,False,False,,,
+24.0,,,,False,False,,False,False,,,
+25.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+26.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+27.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+28.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+29.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+30.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+31.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+32.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+33.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+34.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+35.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+36.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+37.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+38.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+39.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+40.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+41.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+42.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+43.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+44.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+45.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+46.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+47.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+48.0,LAP 1/67 35,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+49.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+50.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+51.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+52.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+53.0,LAP 1/67,1.0,,False,False,457.0855,True,True,0.0,dry,dry
+54.0,REPLAY,,,True,False,,False,False,,,
+55.0,REPLAY,,,True,False,,False,False,,,
+56.0,REPLAY,,,True,False,,False,False,,,
+57.0,REPLAY,,,True,False,,False,False,,,
+58.0,REPLAY,,,True,False,,False,False,,,
+59.0,REPLAY,,,True,False,,False,False,,,
+60.0,REPLAY,,,True,False,,False,False,,,
+61.0,REPLAY,,,True,False,,False,False,,,
+62.0,,,,False,False,,False,False,,,
+63.0,LAP 26/67 VET IN PIT,26.0,,False,False,2424.316,True,True,0.0,dry,dry
+64.0,= =L LAP 26/67 VET PIT,26.0,,False,False,2424.316,True,True,0.0,dry,dry
+65.0,LAP 26167 BOT Interval,26.0,,False,True,2424.316,True,True,0.0,dry,dry
+66.0,LAP 26167 BOT Interval,26.0,,False,True,2424.316,True,True,0.0,dry,dry
+67.0,LAP 26167 BOT Interval,26.0,,False,True,2424.316,True,True,0.0,dry,dry
+68.0,YELLOW FLAG SECTORS2 &3,,,False,False,,False,False,,,
+69.0,YELLOW FLAG SECTORS2&3,,,False,False,,False,False,,,
+70.0,LAP 29/67 SECTORS2&3,29.0,,False,False,2668.3565,True,True,0.0,dry,dry
+71.0,EPLAY,,,False,False,,False,False,,,
+72.0,REPLAY PZERD,,,True,False,,False,False,,,
+73.0,REPLAY,,,True,False,,False,False,,,
+74.0,REPLAY,,,True,False,,False,False,,,
+75.0,REPLAY,,,True,False,,False,False,,,
+76.0,REPLAY,,,True,False,,False,False,,,
+77.0,REPLAY,,,True,False,,False,False,,,
+78.0,REPLAY,,,True,False,,False,False,,,
+79.0,REPLAY,,,True,False,,False,False,,,
+80.0,REPLAY,,,True,False,,False,False,,,
+81.0,REPLAY,,,True,False,,False,False,,,
+82.0,REPLAY A,,,True,False,,False,False,,,
+83.0,REPLAY,,,True,False,,False,False,,,
+84.0,LAP 33/67 RAI Interval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+85.0,LAP 33/67 RAI Interval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+86.0,LAP 33/67 RAI Interval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+87.0,LAP 33/67 RAI Intenval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+88.0,LAP 33/67 RAI Interval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+89.0,LAP 33/67 RAI Intenval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+90.0,LAP 33/67 RAI Intenval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+91.0,LAP 33/67 RAI Intenval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+92.0,LAP 33/67 RAI Intenval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+93.0,LAP 33/67 RAI Interval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+94.0,LAP 33/67 RAI Interval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+95.0,LAP 33/67 RAI Interval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+96.0,WA JOHNNIE WA LAP 33/67 RAI Intenval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+97.0,LAP 33/67 RAI Intenval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+98.0,LAP 33/67 RAI Intenval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+99.0,LAP 33/67 RAI Interval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+100.0,LAP 33/67 RAI Interval Ioh,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+101.0,LAP 33/67 RAI Intenval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+102.0,LAP 33/67 RAI Interval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+103.0,LAP 33/67 RAI Intenval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+104.0,LAP 33/67 RAI Interval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+105.0,LAP 33/67 50 RAI Interval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+106.0,LAP 33/67 RAI Interval,33.0,,False,False,2981.9139999999998,True,True,0.0,dry,dry
+107.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+108.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+109.0,Joma LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+110.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+111.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+112.0,I a E LAP KER JoHNC 39/67 RAI Interval,,,False,False,,False,False,,,
+113.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+114.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+115.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+116.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+117.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+118.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+119.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+120.0,LAP 39/67 RAI Intenval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+121.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+122.0,LAP 39/67 RAI Intenval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+123.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+124.0,LAP 39/67 RAI Intenval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+125.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+126.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+127.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+128.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+129.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+130.0,LAP 39/67 RAI Intenval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+131.0,LAP 39/67 RAI Intenval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+132.0,LAP 39/67 RAI Intenval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+133.0,LAP 39/67 RAI Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+134.0,LAP 39/67 VET Intenval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+135.0,LAP 39/67 VET Intenval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+136.0,LAP 39/67 VET Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+137.0,LAP 39/67 VET Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+138.0,LAP 39/67 VET Interval,39.0,,False,False,3451.244,True,True,0.0,dry,dry
+139.0,LAD 42167 VET Interval,,,False,False,,False,False,,,
+140.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+141.0,LAD 42167 VET Interval,,,False,False,,False,False,,,
+142.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+143.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+144.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+145.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+146.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+147.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+148.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+149.0,V LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+150.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+151.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+152.0,LAP 42167 VET Intenval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+153.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+154.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+155.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+156.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+157.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+158.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+159.0,LAP 42167 VET Intenval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+160.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+161.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+162.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+163.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+164.0,LAP 42167 VET Inttenval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+165.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+166.0,LAP 42167 VET Intenval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+167.0,LAP 42167 VET Intenval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+168.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+169.0,LAP 42167 VET Interval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+170.0,LAP 42167 VET Intenval,42.0,,False,True,3684.1675,True,True,0.0,dry,dry
+171.0,LAP 43/67 VET Interval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+172.0,LAP 43/67 VET Interval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+173.0,LAP 43/67 VET Intenval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+174.0,LAP 43/67 VET Intenval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+175.0,LAP 43/67 VET Intenval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+176.0,LAP 43/67 VET Intenval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+177.0,LAP 43/67 VET Intenval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+178.0,LAP 43/67 VET Intenval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+179.0,LAP 43/67 VET Intenval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+180.0,LAP 43/67 VET Intenval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+181.0,LAP 43/67 VET Interval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+182.0,LAP 43/67 VET Interval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+183.0,LAP 43/67 VET Interval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+184.0,LAP 43/67 VET Interval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+185.0,LAP 43/67 VET Intenval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+186.0,LAP 43/67 VET Interval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+187.0,LAP 43/67 VET Intenval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+188.0,LAP 43/ 67 7l VET Interval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+189.0,LAP 43/67 VET Intenval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+190.0,LAP 43/ 67 VET Interval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+191.0,LAP 43/67 VET Interval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+192.0,LAP 43/67 VET Interval to,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+193.0,LAP 43/67 VET Interval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+194.0,LAP 43/67 irate VET Interval,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+195.0,LAP 43/67 VET,43.0,,False,False,3761.9295,True,True,0.0,dry,dry
+196.0,LAP 44/67 VET Intenval,44.0,,False,False,3839.916,True,True,0.0658900766603104,wetting,dry
+197.0,LAP 44/67 VET Interval,44.0,,False,False,3839.916,True,True,0.0658900766603104,wetting,dry
+198.0,LAP 44/67 VET Intenval,44.0,,False,False,3839.916,True,True,0.0658900766603104,wetting,dry
+199.0,LAP 44/67 VET Intenval,44.0,,False,False,3839.916,True,True,0.0658900766603104,wetting,dry
+200.0,LAP 44/67 VET Interval,44.0,,False,False,3839.916,True,True,0.0658900766603104,wetting,dry
+201.0,LAP 441 67 VET Interval,44.0,,False,False,3839.916,True,True,0.0658900766603104,wetting,dry
+202.0,LAP 441 67 VET Intenval,44.0,,False,False,3839.916,True,True,0.0658900766603104,wetting,dry
+203.0,LAP 441 67 VET Interval,44.0,,False,False,3839.916,True,True,0.0658900766603104,wetting,dry
+204.0,LAP 441 67 VET Interval,44.0,,False,False,3839.916,True,True,0.0658900766603104,wetting,dry
+205.0,LAP 44/67 VET Interval,44.0,,False,False,3839.916,True,True,0.0658900766603104,wetting,dry
+206.0,LAP 441 67 VET Interval,44.0,,False,False,3839.916,True,True,0.0658900766603104,wetting,dry
+207.0,LAP 44/67 VET Interval,44.0,,False,False,3839.916,True,True,0.0658900766603104,wetting,dry
+208.0,REPLAY,,,True,False,,False,False,,,
+209.0,REPLAY,,,True,False,,False,False,,,
+210.0,REPLAY,,,True,False,,False,False,,,
+211.0,REPLAY,,,True,False,,False,False,,,
+212.0,REPLAY,,,True,False,,False,False,,,
+213.0,REPLAY,,,True,False,,False,False,,,
+214.0,REPLAY,,,True,False,,False,False,,,
+215.0,REPLAY,,,True,False,,False,False,,,
+216.0,REPLAY,,,True,False,,False,False,,,
+217.0,REPLAY,,,True,False,,False,False,,,
+218.0,REPLAY,,,True,False,,False,False,,,
+219.0,REPLAY,,,True,False,,False,False,,,
+220.0,REPLAY,,,True,False,,False,False,,,
+221.0,REPLAY,,,True,False,,False,False,,,
+222.0,LAP 49167 CURRENT TyRE,49.0,,False,True,4237.6685,True,True,0.0312659339909084,dry,dry
+223.0,LAP 49167 CURRENT TYRE,49.0,,False,True,4237.6685,True,True,0.0312659339909084,dry,dry
+224.0,LAP 49167 CURRENT TYRE,49.0,,False,True,4237.6685,True,True,0.0312659339909084,dry,dry
+225.0,LAP 49167 CURRENT TYRE,49.0,,False,True,4237.6685,True,True,0.0312659339909084,dry,dry
+226.0,LAP 49167 CURRENT Tyre,49.0,,False,True,4237.6685,True,True,0.0312659339909084,dry,dry
+227.0,LAP 49167 CURRENT TyRE,49.0,,False,True,4237.6685,True,True,0.0312659339909084,dry,dry
+228.0,LAP 49167 CURRENT TYRE,49.0,,False,True,4237.6685,True,True,0.0312659339909084,dry,dry
+229.0,,,,False,False,,False,False,,,
+230.0,REPLAY,,,True,False,,False,False,,,
+231.0,REPLAY,,,True,False,,False,False,,,
+232.0,REPLAY,,,True,False,,False,False,,,
+233.0,REPLAY,,,True,False,,False,False,,,
+234.0,REPLAY,,,True,False,,False,False,,,
+235.0,REPLAY,,,True,False,,False,False,,,
+236.0,REPLAY,,,True,False,,False,False,,,
+237.0,REPLAY,,,True,False,,False,False,,,
+238.0,REPLAY,,,True,False,,False,False,,,
+239.0,REPLAY,,,True,False,,False,False,,,
+240.0,REPLAY,,,True,False,,False,False,,,
+241.0,LAP 51/67 VET Leader,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+242.0,LAP 51/67 VET Leader,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+243.0,LAP 51/67 VET Leader,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+244.0,LAP 51/67 VET Leader,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+245.0,LAP 51/67 VET,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+246.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+247.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+248.0,E LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+249.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+250.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+251.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+252.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+253.0,LAP 51/67 VET Intenval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+254.0,LAP 51/67 VET Intenval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+255.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+256.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+257.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+258.0,LAP 51/67 VET Interval RELU,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+259.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+260.0,LAP 51/67 VET Intenval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+261.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+262.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+263.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+264.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+265.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+266.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+267.0,LAP 51/67 VET Interval,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+268.0,YELLOW FLAG SecTOR 2,,,False,False,,False,False,,,
+269.0,YELLOW FLAG,,,False,False,,False,False,,,
+270.0,YELLOW FLAG SECTORS 2 & 3,,,False,False,,False,False,,,
+271.0,YELLOW FLAG SEcTORS 2 & 3,,,False,False,,False,False,,,
+272.0,51/67 SECTORS 2 &3 Ld,,,False,False,,False,False,,,
+273.0,LAP 51/67 SECTORS 2 & 3,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+274.0,LAP 51/67 SECTORS 2 & 3,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+275.0,LAP 51/67 SECTORS 2 & 3,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+276.0,LAP 51/67 SECTORS 2 & 3,51.0,,False,False,4405.82,True,True,0.015306445448803,dry,dry
+277.0,YELLOW FLAG SEcTOR 3,,,False,False,,False,False,,,
+278.0,YELLOW FLAG SecTOR 3,,,False,False,,False,False,,,
+279.0,YELLOW FLAG SecTOR 3,,,False,False,,False,False,,,
+280.0,YELLOW FLAG SecTOR 3,,,False,False,,False,False,,,
+281.0,LAP SecTOR 3,,,False,False,,False,False,,,
+282.0,LAP 52/67 SecTOR 3,52.0,,False,False,4506.0545,True,True,0.1020438570876854,wetting,dry
+283.0,LAP 52/67 SecTOR 3,52.0,,False,False,4506.0545,True,True,0.1020438570876854,wetting,dry
+284.0,LAP 52/67 SecTOR 3,52.0,,False,False,4506.0545,True,True,0.1020438570876854,wetting,dry
+285.0,,,,False,False,,False,False,,,
+286.0,REPLAY,,,True,False,,False,False,,,
+287.0,REPLAY,,,True,False,,False,False,,,
+288.0,REPLAY,,,True,False,,False,False,,,
+289.0,REPLAY,,,True,False,,False,False,,,
+290.0,REPLAY,,,True,False,,False,False,,,
+291.0,REPLAY,,,True,False,,False,False,,,
+292.0,REPLAY,,,True,False,,False,False,,,
+293.0,LAP 52167 1 FA,52.0,,False,True,4506.0545,True,True,0.1020438570876854,wetting,dry
+294.0,LAP 52167,52.0,,False,True,4506.0545,True,True,0.1020438570876854,wetting,dry
+295.0,LAP 52/67,52.0,,False,False,4506.0545,True,True,0.1020438570876854,wetting,dry
+296.0,LAP 52167 1,52.0,,False,True,4506.0545,True,True,0.1020438570876854,wetting,dry
+297.0,,,,False,False,,False,False,,,
+298.0,SAFETY CAR 1,,,False,False,,False,False,,,
+299.0,SAFETY CAR,,,False,False,,False,False,,,
+300.0,SAFETY CAR,,,False,False,,False,False,,,
+301.0,SAFETY CAR (ia),,,False,False,,False,False,,,
+302.0,FC GO,,,False,False,,False,False,,,
+303.0,LAP 53/67 1,53.0,,False,False,4627.99,True,True,0.1461338212709576,wetting,dry
+304.0,LAP 53/67,53.0,,False,False,4627.99,True,True,0.1461338212709576,wetting,dry
+305.0,LAP 53/67 1,53.0,,False,False,4627.99,True,True,0.1461338212709576,wetting,dry
+306.0,LAP 53/67,53.0,,False,False,4627.99,True,True,0.1461338212709576,wetting,dry
+307.0,,,,False,False,,False,False,,,
+308.0,SAFETY CAR,,,False,False,,False,False,,,
+309.0,SAFETY CAR,,,False,False,,False,False,,,
+310.0,SAFETY CAR,,,False,False,,False,False,,,
+311.0,REPLAY,,,True,False,,False,False,,,
+312.0,REPLAY,,,True,False,,False,False,,,
+313.0,REPLAY,,,True,False,,False,False,,,
+314.0,REPLAY,,,True,False,,False,False,,,
+315.0,REPLAY,,,True,False,,False,False,,,
+316.0,REPLAY,,,True,False,,False,False,,,
+317.0,REPLAY,,,True,False,,False,False,,,
+318.0,REPLAY,,,True,False,,False,False,,,
+319.0,REPLAY,,,True,False,,False,False,,,
+320.0,REPLAY,,,True,False,,False,False,,,
+321.0,REPLAY,,,True,False,,False,False,,,
+322.0,REPLAY,,,True,False,,False,False,,,
+323.0,REPLAY,,,True,False,,False,False,,,
+324.0,REPLAY,,,True,False,,False,False,,,
+325.0,REPLAY,,,True,False,,False,False,,,
+326.0,,,,False,False,,False,False,,,
+327.0,SAFETY CAR,,,False,False,,False,False,,,
+328.0,SAFETY CAR,,,False,False,,False,False,,,
+329.0,SAFETY CAR,,,False,False,,False,False,,,
+330.0,54| 67,,,False,False,,False,False,,,
+331.0,LAP 54/67,54.0,,False,False,4758.972,True,True,0.1470453017184011,dry,dry
+332.0,LAP 54/67,54.0,,False,False,4758.972,True,True,0.1470453017184011,dry,dry
+333.0,54/67 58167 HAM Intenval,,,False,False,,False,False,,,
+334.0,LAP 58/67 HAM Interval,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+335.0,LAP 58/67 HAM Interval MC,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+336.0,LAP 58/67 BATTLE FOR Ist,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+337.0,LAP 58/67 BATTLE FOR 1st,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+338.0,LAP 58/67 BATTLE FOR 1st,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+339.0,LAP 58/67 BATTLE FOR 1st,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+340.0,LAP R 58/67 BATTLE FOR 1st,,,False,False,,False,False,,,
+341.0,LAP 58/67 BATTLE FOR 1st,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+342.0,LAP 58/67 BATTLE FOR 1st,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+343.0,LAP 58/67 BATTLE FOR 1st,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+344.0,LAP 58/67,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+345.0,LAP 58/67 BATTLE FOR,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+346.0,LAP 58/67 BATTLE FOR,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+347.0,LAP 58/67 BATTLE FOR,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+348.0,LAP 58/67 BATTLE FOR,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+349.0,LAP 58/67 BATTLE FOR,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+350.0,LAP 58/67 BATTLE FOR,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+351.0,LAP 58/67,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+352.0,LAP 58/67 BATTLE FOR 2nd,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+353.0,LAP 58/67 BATTLE FOR Znd,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+354.0,LAP 58/67 BATTLE FOR 2nd,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+355.0,LAP 58/67 BATTLE FOR 2nd,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+356.0,LAP 58/67 BATTLE FOR 2nd,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+357.0,LAP 58/67 HAMILT,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+358.0,LAP 58/67 HAM Interval,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+359.0,LAP 58/67 HAM Interval,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+360.0,LAP 58/67 HAM Interval,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+361.0,LAP 58/67 HAM Intenal,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+362.0,LAP 58/67 HAM Intenval,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+363.0,LAP 58/67 HAM Intenval,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+364.0,LAP 58/67 HAM Interval,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+365.0,LAP 58/67 HAM Interval,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+366.0,LAP 58/67 HAM Interval,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+367.0,LAP 58/67 HAM Interval,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+368.0,LAP 58/67 HAM Interval,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+369.0,LAP 58/67 HAM Interval,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+370.0,LAP 58/67 HAM Interval,58.0,,False,False,5245.282999999999,True,True,2.8300394122100438e-05,dry,dry
+371.0,LAP 67/67 HAM Interval,67.0,,False,False,5952.012500000001,True,True,,unknown,unknown
+372.0,LAP 67/67 HAM Interval,67.0,,False,False,5952.012500000001,True,True,,unknown,unknown
+373.0,LAP 67/67 HAM Interval,67.0,,False,False,5952.012500000001,True,True,,unknown,unknown
+374.0,LAP 67/67 HAM Interval,67.0,,False,False,5952.012500000001,True,True,,unknown,unknown
+375.0,LAP 67/67 HAM Interval,67.0,,False,False,5952.012500000001,True,True,,unknown,unknown
+376.0,LAP 67/67 HAM Interval,67.0,,False,False,5952.012500000001,True,True,,unknown,unknown
+377.0,LAP 67/67 HAM Interval,67.0,,False,False,5952.012500000001,True,True,,unknown,unknown
+378.0,LAP 67/67 HAM Interval,67.0,,False,False,5952.012500000001,True,True,,unknown,unknown
+379.0,LAP 67/67 HAM Interval,67.0,,False,False,5952.012500000001,True,True,,unknown,unknown
+380.0,LAP 67/67 FL HAM Interval,67.0,,False,False,5952.012500000001,True,True,,unknown,unknown
+381.0,HAMILTON,,,False,False,,False,False,,,
+382.0,HAMILTON,,,False,False,,False,False,,,
+383.0,HAMILTON,,,False,False,,False,False,,,
+384.0,LAI 67/67 I HAMILTON,,,False,False,,False,False,,,
+385.0,LAF 67/67 HAMILTON ACT,,,False,False,,False,False,,,
+386.0,JN LAF 67/67 AFE I HAMILTON,,,False,False,,False,False,,,
+387.0,LAF 67/67 HAMILTON,,,False,False,,False,False,,,
+388.0,LAF 67/67 HAMILTON,,,False,False,,False,False,,,
+389.0,LAF 67/67 HAMILTON,,,False,False,,False,False,,,
+390.0,LAF 67/67 I HAMILTON,,,False,False,,False,False,,,
+391.0,LAF 67/67 HAMILTON,,,False,False,,False,False,,,
+392.0,,,,False,False,,False,False,,,
+393.0,,,,False,False,,False,False,,,
+394.0,,,,False,False,,False,False,,,
+395.0,,,,False,False,,False,False,,,
+396.0,,,,False,False,,False,False,,,
+397.0,,,,False,False,,False,False,,,
+398.0,,,,False,False,,False,False,,,
+399.0,,,,False,False,,False,False,,,
+400.0,,,,False,False,,False,False,,,
+401.0,,,,False,False,,False,False,,,
+402.0,,,,False,False,,False,False,,,
+403.0,,,,False,False,,False,False,,,
+404.0,,,,False,False,,False,False,,,
+405.0,,,,False,False,,False,False,,,
+406.0,,,,False,False,,False,False,,,
+407.0,,,,False,False,,False,False,,,
+408.0,,,,False,False,,False,False,,,
+409.0,,,,False,False,,False,False,,,
+410.0,,,,False,False,,False,False,,,
+411.0,,,,False,False,,False,False,,,
+412.0,,,,False,False,,False,False,,,
+413.0,,,,False,False,,False,False,,,
+414.0,,,,False,False,,False,False,,,
+415.0,,,,False,False,,False,False,,,
+416.0,,,,False,False,,False,False,,,
+417.0,,,,False,False,,False,False,,,
+418.0,,,,False,False,,False,False,,,
+419.0,,,,False,False,,False,False,,,
+420.0,,,,False,False,,False,False,,,
+421.0,,,,False,False,,False,False,,,
+422.0,,,,False,False,,False,False,,,
+423.0,,,,False,False,,False,False,,,
+424.0,,,,False,False,,False,False,,,
+425.0,,,,False,False,,False,False,,,
+426.0,,,,False,False,,False,False,,,
+427.0,,,,False,False,,False,False,,,
+428.0,,,,False,False,,False,False,,,
+429.0,,,,False,False,,False,False,,,
+430.0,,,,False,False,,False,False,,,
+431.0,,,,False,False,,False,False,,,
+432.0,,,,False,False,,False,False,,,
+433.0,,,,False,False,,False,False,,,
+434.0,,,,False,False,,False,False,,,
+435.0,,,,False,False,,False,False,,,
+436.0,,,,False,False,,False,False,,,
+437.0,,,,False,False,,False,False,,,
+438.0,,,,False,False,,False,False,,,
+439.0,,,,False,False,,False,False,,,
+440.0,,,,False,False,,False,False,,,
+441.0,,,,False,False,,False,False,,,

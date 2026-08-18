@@ -1,0 +1,486 @@
+video_time_s,text,lap_read,countdown_s,is_replay,exact,session_time_s,lap_kept,usable,W_smooth,state,band
+0.0,,,,False,False,,False,False,,,
+1.0,,,,False,False,,False,False,,,
+2.0,,,,False,False,,False,False,,,
+3.0,,,,False,False,,False,False,,,
+4.0,,,,False,False,,False,False,,,
+5.0,,,,False,False,,False,False,,,
+6.0,,,,False,False,,False,False,,,
+7.0,,,,False,False,,False,False,,,
+8.0,Louis Vuitio,,,False,False,,False,False,,,
+9.0,,,,False,False,,False,False,,,
+10.0,,,,False,False,,False,False,,,
+11.0,,,,False,False,,False,False,,,
+12.0,,,,False,False,,False,False,,,
+13.0,,,,False,False,,False,False,,,
+14.0,LAP 4144,41.0,,False,True,,False,False,,,
+15.0,LAP 4/44,4.0,,False,False,8694.364000000001,True,True,0.5,damp,damp
+16.0,LAP 4144,41.0,,False,True,,False,False,,,
+17.0,LAP 4144,41.0,,False,True,,False,False,,,
+18.0,LAP 4144,41.0,,False,True,,False,False,,,
+19.0,LAP 4144,41.0,,False,True,,False,False,,,
+20.0,LAP 4144,41.0,,False,True,,False,False,,,
+21.0,LAP 4/44,4.0,,False,False,8694.364000000001,True,True,0.5,damp,damp
+22.0,,,,False,False,,False,False,,,
+23.0,LAP 4144,41.0,,False,True,,False,False,,,
+24.0,LAP 4144,41.0,,False,True,,False,False,,,
+25.0,LAP 4144,41.0,,False,True,,False,False,,,
+26.0,LAP 4144,41.0,,False,True,,False,False,,,
+27.0,LAP 4144,41.0,,False,True,,False,False,,,
+28.0,LAP 4144,41.0,,False,True,,False,False,,,
+29.0,LAP 4144,41.0,,False,True,,False,False,,,
+30.0,LAP 4/44,4.0,,False,False,8694.364000000001,True,True,0.5,damp,damp
+31.0,LAP 4/44,4.0,,False,False,8694.364000000001,True,True,0.5,damp,damp
+32.0,LAP 4144,41.0,,False,True,,False,False,,,
+33.0,LAP5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+34.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+35.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+36.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+37.0,MC LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+38.0,LAP5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+39.0,L LAP5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+40.0,LAP5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+41.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+42.0,LAP5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+43.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+44.0,LAP 5144 8,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+45.0,LAP 5/44,5.0,,False,False,8845.3245,True,True,0.5,damp,damp
+46.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+47.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+48.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+49.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+50.0,chadpions 1 LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+51.0,LAP5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+52.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+53.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+54.0,LAP5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+55.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+56.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+57.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+58.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+59.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+60.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+61.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+62.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+63.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+64.0,LAP5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+65.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+66.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+67.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+68.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+69.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+70.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+71.0,LAP5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+72.0,LAP5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+73.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+74.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+75.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+76.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+77.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+78.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+79.0,LAP5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+80.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+81.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+82.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+83.0,LAP 5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+84.0,LAP5144,5.0,,False,True,8845.3245,True,True,0.5,damp,damp
+85.0,LAP 5/44,5.0,,False,False,8845.3245,True,True,0.5,damp,damp
+86.0,,,,False,False,,False,False,,,
+87.0,LAP 6/44,6.0,,False,False,8964.6655,True,True,0.5,damp,damp
+88.0,LAP 6 /44,6.0,,False,False,8964.6655,True,True,0.5,damp,damp
+89.0,LAP 6/44,6.0,,False,False,8964.6655,True,True,0.5,damp,damp
+90.0,LAP 6144,6.0,,False,True,8964.6655,True,True,0.5,damp,damp
+91.0,LAP 6144,6.0,,False,True,8964.6655,True,True,0.5,damp,damp
+92.0,LAP 6144,6.0,,False,True,8964.6655,True,True,0.5,damp,damp
+93.0,LAP 6144,6.0,,False,True,8964.6655,True,True,0.5,damp,damp
+94.0,LAP 6144,6.0,,False,True,8964.6655,True,True,0.5,damp,damp
+95.0,LAP 6144,6.0,,False,True,8964.6655,True,True,0.5,damp,damp
+96.0,LAP 6 /44,6.0,,False,False,8964.6655,True,True,0.5,damp,damp
+97.0,LAP 6144,6.0,,False,True,8964.6655,True,True,0.5,damp,damp
+98.0,LAP 6144,6.0,,False,True,8964.6655,True,True,0.5,damp,damp
+99.0,LAP 6144,6.0,,False,True,8964.6655,True,True,0.5,damp,damp
+100.0,,,,False,False,,False,False,,,
+101.0,LAP 8144,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+102.0,LAP 8144,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+103.0,LAP 844,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+104.0,LAP 844,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+105.0,LAP 8144,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+106.0,LAP 8144,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+107.0,LAP 844,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+108.0,LAP 8144,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+109.0,LAP 8144,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+110.0,LAP 8144 DLD 5,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+111.0,OLs 5e LAP 844 74,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+112.0,LAP 844,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+113.0,LAP 8144,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+114.0,LAP 8/44,8.0,,False,False,9204.3465,True,True,0.5,damp,damp
+115.0,LAP 8144,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+116.0,,,,False,False,,False,False,,,
+117.0,LAP 8144,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+118.0,LAP 8144,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+119.0,LAP 8144,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+120.0,LAP 844,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+121.0,LAP 8144,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+122.0,LAP 844,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+123.0,LAP 844,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+124.0,LAP 8144,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+125.0,LAP 844,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+126.0,LAP 844,8.0,,False,True,9204.3465,True,True,0.5,damp,damp
+127.0,,,,False,False,,False,False,,,
+128.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+129.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+130.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+131.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+132.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+133.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+134.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+135.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+136.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+137.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+138.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+139.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+140.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+141.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+142.0,,,,False,False,,False,False,,,
+143.0,,,,False,False,,False,False,,,
+144.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+145.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+146.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+147.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+148.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+149.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+150.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+151.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+152.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+153.0,LAP 9144 Din,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+154.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+155.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+156.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+157.0,LAP 9144,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+158.0,LAP 9144 Di,9.0,,False,True,9325.3565,True,True,0.5,damp,damp
+159.0,,,,False,False,,False,False,,,
+160.0,LAP 12144,12.0,,False,True,9690.846,True,True,0.3515699546309075,drying,damp
+161.0,LAP 12144,12.0,,False,True,9690.846,True,True,0.3515699546309075,drying,damp
+162.0,LAP 12 /44,12.0,,False,False,9690.846,True,True,0.3515699546309075,drying,damp
+163.0,LAP 12/44,12.0,,False,False,9690.846,True,True,0.3515699546309075,drying,damp
+164.0,LAP 12/44,12.0,,False,False,9690.846,True,True,0.3515699546309075,drying,damp
+165.0,LAP 12/44 Dia,12.0,,False,False,9690.846,True,True,0.3515699546309075,drying,damp
+166.0,LAP 12/44,12.0,,False,False,9690.846,True,True,0.3515699546309075,drying,damp
+167.0,LAP 12/44,12.0,,False,False,9690.846,True,True,0.3515699546309075,drying,damp
+168.0,LAP 12/44 Dia Lozdor,12.0,,False,False,9690.846,True,True,0.3515699546309075,drying,damp
+169.0,LAP 12/44,12.0,,False,False,9690.846,True,True,0.3515699546309075,drying,damp
+170.0,LAP 12/44,12.0,,False,False,9690.846,True,True,0.3515699546309075,drying,damp
+171.0,LAP 12/44 Dia,12.0,,False,False,9690.846,True,True,0.3515699546309075,drying,damp
+172.0,LAP 12/44 Dia,12.0,,False,False,9690.846,True,True,0.3515699546309075,drying,damp
+173.0,LAP 12/44 Dia,12.0,,False,False,9690.846,True,True,0.3515699546309075,drying,damp
+174.0,LAP 12 /44,12.0,,False,False,9690.846,True,True,0.3515699546309075,drying,damp
+175.0,LAP 12144,12.0,,False,True,9690.846,True,True,0.3515699546309075,drying,damp
+176.0,,,,False,False,,False,False,,,
+177.0,LAP 13/44,13.0,,False,False,9813.542,True,True,0.0787282288524028,dry,dry
+178.0,LAP 13/44,13.0,,False,False,9813.542,True,True,0.0787282288524028,dry,dry
+179.0,LAP 13/44,13.0,,False,False,9813.542,True,True,0.0787282288524028,dry,dry
+180.0,LAP 13/44,13.0,,False,False,9813.542,True,True,0.0787282288524028,dry,dry
+181.0,LAP 13/44,13.0,,False,False,9813.542,True,True,0.0787282288524028,dry,dry
+182.0,LAP 13/44,13.0,,False,False,9813.542,True,True,0.0787282288524028,dry,dry
+183.0,,,,False,False,,False,False,,,
+184.0,,,,False,False,,False,False,,,
+185.0,RARLAY,,,False,False,,False,False,,,
+186.0,,,,False,False,,False,False,,,
+187.0,,,,False,False,,False,False,,,
+188.0,,,,False,False,,False,False,,,
+189.0,RAPLAY,,,False,False,,False,False,,,
+190.0,RAPLAY,,,False,False,,False,False,,,
+191.0,RAPLAY,,,False,False,,False,False,,,
+192.0,RAPLAY,,,False,False,,False,False,,,
+193.0,,,,False,False,,False,False,,,
+194.0,,,,False,False,,False,False,,,
+195.0,,,,False,False,,False,False,,,
+196.0,,,,False,False,,False,False,,,
+197.0,to.con LAP 13/44,13.0,,False,False,9813.542,True,True,0.0787282288524028,dry,dry
+198.0,LAP 13/44,13.0,,False,False,9813.542,True,True,0.0787282288524028,dry,dry
+199.0,LAP 13/44,13.0,,False,False,9813.542,True,True,0.0787282288524028,dry,dry
+200.0,LAP 13/44,13.0,,False,False,9813.542,True,True,0.0787282288524028,dry,dry
+201.0,LAP 14/44,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+202.0,LAP 14/44,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+203.0,LAP 14/44 Noddic torvzi,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+204.0,LAP 14/44 Nioddic,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+205.0,LAP 14 144 Nioddic Intorv7,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+206.0,LAP 14 /44 Oa Noddic,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+207.0,LAP 14/44 Noddic,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+208.0,LAP 14/44 Noddic tar,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+209.0,LAP 14/44 Noddic,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+210.0,LAP 14/44 Nioddic to,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+211.0,LAP 14/44 Noddic,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+212.0,LAP 14/44 Noddic,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+213.0,LAP 14/44 Noddic te,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+214.0,LAP 1444 Noddic 0,14.0,,False,True,9935.9405,True,True,0.0016821480003872,dry,dry
+215.0,LAP 14/44 Noddic Intorv7,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+216.0,LAP 14/44,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+217.0,LAP 14 /44 Dia,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+218.0,LAP 14/44 Dia,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+219.0,LAP 14/44 Di,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+220.0,LAP 1444 Di,14.0,,False,True,9935.9405,True,True,0.0016821480003872,dry,dry
+221.0,LAP 14/44,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+222.0,LAP 14/44,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+223.0,LAP 14/44,14.0,,False,False,9935.9405,True,True,0.0016821480003872,dry,dry
+224.0,LAP 14144,14.0,,False,True,9935.9405,True,True,0.0016821480003872,dry,dry
+225.0,,,,False,False,,False,False,,,
+226.0,,,,False,False,,False,False,,,
+227.0,,,,False,False,,False,False,,,
+228.0,,,,False,False,,False,False,,,
+229.0,,,,False,False,,False,False,,,
+230.0,,,,False,False,,False,False,,,
+231.0,,,,False,False,,False,False,,,
+232.0,RAPLAY,,,False,False,,False,False,,,
+233.0,RARLAY,,,False,False,,False,False,,,
+234.0,,,,False,False,,False,False,,,
+235.0,,,,False,False,,False,False,,,
+236.0,,,,False,False,,False,False,,,
+237.0,,,,False,False,,False,False,,,
+238.0,,,,False,False,,False,False,,,
+239.0,LAP 17/44,17.0,,False,False,10267.2665,True,True,3.694139579457618e-08,dry,dry
+240.0,LAP 17144,17.0,,False,True,10267.2665,True,True,3.694139579457618e-08,dry,dry
+241.0,LAP 17144,17.0,,False,True,10267.2665,True,True,3.694139579457618e-08,dry,dry
+242.0,LAP 17144,17.0,,False,True,10267.2665,True,True,3.694139579457618e-08,dry,dry
+243.0,LAP 17144,17.0,,False,True,10267.2665,True,True,3.694139579457618e-08,dry,dry
+244.0,LAP 17/44,17.0,,False,False,10267.2665,True,True,3.694139579457618e-08,dry,dry
+245.0,LAP 17144,17.0,,False,True,10267.2665,True,True,3.694139579457618e-08,dry,dry
+246.0,{ LAP 17/44,17.0,,False,False,10267.2665,True,True,3.694139579457618e-08,dry,dry
+247.0,LAP 17144,17.0,,False,True,10267.2665,True,True,3.694139579457618e-08,dry,dry
+248.0,LAP 17144,17.0,,False,True,10267.2665,True,True,3.694139579457618e-08,dry,dry
+249.0,LAP 17/44,17.0,,False,False,10267.2665,True,True,3.694139579457618e-08,dry,dry
+250.0,LAP 17/44 ELL,17.0,,False,False,10267.2665,True,True,3.694139579457618e-08,dry,dry
+251.0,LAP 17144,17.0,,False,True,10267.2665,True,True,3.694139579457618e-08,dry,dry
+252.0,LAP 17[44,17.0,,False,False,10267.2665,True,True,3.694139579457618e-08,dry,dry
+253.0,LAP 17144,17.0,,False,True,10267.2665,True,True,3.694139579457618e-08,dry,dry
+254.0,LAP 17144,17.0,,False,True,10267.2665,True,True,3.694139579457618e-08,dry,dry
+255.0,LAP 17144,17.0,,False,True,10267.2665,True,True,3.694139579457618e-08,dry,dry
+256.0,LAP 17/44,17.0,,False,False,10267.2665,True,True,3.694139579457618e-08,dry,dry
+257.0,LAP 17/44,17.0,,False,False,10267.2665,True,True,3.694139579457618e-08,dry,dry
+258.0,LAP 17144,17.0,,False,True,10267.2665,True,True,3.694139579457618e-08,dry,dry
+259.0,LAP 17144,17.0,,False,True,10267.2665,True,True,3.694139579457618e-08,dry,dry
+260.0,LAP 17144,17.0,,False,True,10267.2665,True,True,3.694139579457618e-08,dry,dry
+261.0,,,,False,False,,False,False,,,
+262.0,LAP 21 /44 Len,21.0,,False,False,10694.719000000001,True,True,3.144422623199184e-14,dry,dry
+263.0,Lenovo Lenovo Lenovo Lenovo Lenovo LAP 21 /44,21.0,,False,False,10694.719000000001,True,True,3.144422623199184e-14,dry,dry
+264.0,LAP 21 /44,21.0,,False,False,10694.719000000001,True,True,3.144422623199184e-14,dry,dry
+265.0,LAP 21/44,21.0,,False,False,10694.719000000001,True,True,3.144422623199184e-14,dry,dry
+266.0,LAP 21/44,21.0,,False,False,10694.719000000001,True,True,3.144422623199184e-14,dry,dry
+267.0,LAP 21/44,21.0,,False,False,10694.719000000001,True,True,3.144422623199184e-14,dry,dry
+268.0,LAP 21/44,21.0,,False,False,10694.719000000001,True,True,3.144422623199184e-14,dry,dry
+269.0,LAP 21 /44,21.0,,False,False,10694.719000000001,True,True,3.144422623199184e-14,dry,dry
+270.0,LAP 21 /44,21.0,,False,False,10694.719000000001,True,True,3.144422623199184e-14,dry,dry
+271.0,LAP 21/44,21.0,,False,False,10694.719000000001,True,True,3.144422623199184e-14,dry,dry
+272.0,LAP 22 144 0,22.0,,False,False,10801.112000000001,True,True,1.0359489444572789e-15,dry,dry
+273.0,LAP 22 144,22.0,,False,False,10801.112000000001,True,True,1.0359489444572789e-15,dry,dry
+274.0,LAP 22 144,22.0,,False,False,10801.112000000001,True,True,1.0359489444572789e-15,dry,dry
+275.0,LAP 22 /44,22.0,,False,False,10801.112000000001,True,True,1.0359489444572789e-15,dry,dry
+276.0,,,,False,False,,False,False,,,
+277.0,RBPLA,,,False,False,,False,False,,,
+278.0,,,,False,False,,False,False,,,
+279.0,,,,False,False,,False,False,,,
+280.0,,,,False,False,,False,False,,,
+281.0,,,,False,False,,False,False,,,
+282.0,,,,False,False,,False,False,,,
+283.0,RPLA,,,False,False,,False,False,,,
+284.0,,,,False,False,,False,False,,,
+285.0,,,,False,False,,False,False,,,
+286.0,,,,False,False,,False,False,,,
+287.0,,,,False,False,,False,False,,,
+288.0,,,,False,False,,False,False,,,
+289.0,L,,,False,False,,False,False,,,
+290.0,REPLAY,,,True,False,,False,False,,,
+291.0,REPLAY,,,True,False,,False,False,,,
+292.0,,,,False,False,,False,False,,,
+293.0,,,,False,False,,False,False,,,
+294.0,,,,False,False,,False,False,,,
+295.0,,,,False,False,,False,False,,,
+296.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+297.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+298.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+299.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+300.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+301.0,LAP 33144 Ictocl,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+302.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+303.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+304.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+305.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+306.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+307.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+308.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+309.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+310.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+311.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+312.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+313.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+314.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+315.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+316.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+317.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+318.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+319.0,LAP 33144,33.0,,False,True,11971.003499999999,True,True,3.1576716602210046e-32,dry,dry
+320.0,,,,False,False,,False,False,,,
+321.0,,,,False,False,,False,False,,,
+322.0,RAPLA,,,False,False,,False,False,,,
+323.0,RAPLAY,,,False,False,,False,False,,,
+324.0,,,,False,False,,False,False,,,
+325.0,,,,False,False,,False,False,,,
+326.0,,,,False,False,,False,False,,,
+327.0,LAP 35144,35.0,,False,True,12183.915,True,True,2.9132702580448457e-35,dry,dry
+328.0,LAP 35144,35.0,,False,True,12183.915,True,True,2.9132702580448457e-35,dry,dry
+329.0,LAP 35144,35.0,,False,True,12183.915,True,True,2.9132702580448457e-35,dry,dry
+330.0,LAP 35144,35.0,,False,True,12183.915,True,True,2.9132702580448457e-35,dry,dry
+331.0,LAP 35144,35.0,,False,True,12183.915,True,True,2.9132702580448457e-35,dry,dry
+332.0,LAP 35144,35.0,,False,True,12183.915,True,True,2.9132702580448457e-35,dry,dry
+333.0,LAP 35144,35.0,,False,True,12183.915,True,True,2.9132702580448457e-35,dry,dry
+334.0,,,,False,False,,False,False,,,
+335.0,LAP 36/44,36.0,,False,False,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+336.0,LAP 36/44,36.0,,False,False,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+337.0,LAP 36/44,36.0,,False,False,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+338.0,LAP 36144,36.0,,False,True,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+339.0,LAP 36/44,36.0,,False,False,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+340.0,LAP 36/44,36.0,,False,False,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+341.0,LAP 36/44,36.0,,False,False,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+342.0,LAP 36/44,36.0,,False,False,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+343.0,LAP 36/44,36.0,,False,False,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+344.0,LAP 36/44,36.0,,False,False,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+345.0,LAP 36144,36.0,,False,True,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+346.0,LAP 36/44,36.0,,False,False,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+347.0,LAP 36144,36.0,,False,True,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+348.0,LAP 36/44,36.0,,False,False,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+349.0,LAP 36/44,36.0,,False,False,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+350.0,LAP 36/44,36.0,,False,False,12290.425500000001,True,True,9.597944075563812e-37,dry,dry
+351.0,,,,False,False,,False,False,,,
+352.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+353.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+354.0,LAP 39144 0,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+355.0,LAP 39144 0,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+356.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+357.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+358.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+359.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+360.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+361.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+362.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+363.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+364.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+365.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+366.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+367.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+368.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+369.0,LAP 39144,39.0,,False,True,12609.793,True,True,2.9173562165485905e-41,dry,dry
+370.0,,,,False,False,,False,False,,,
+371.0,LAP 43/44,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+372.0,LAP 43/44,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+373.0,IOET LAP 43/44,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+374.0,LAP 43/44,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+375.0,LAP 43/44 MO,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+376.0,IOET & LAP 43/44,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+377.0,MOL 0 LAP 43144,43.0,,False,True,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+378.0,LAP 43144,43.0,,False,True,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+379.0,LAP 43/44,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+380.0,LAP 43/44,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+381.0,LAP 43/44,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+382.0,LAP 43/44,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+383.0,LAP 43/44,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+384.0,LAP 43/44,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+385.0,3 LAP 43/44,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+386.0,LAP 43/44 1,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+387.0,LAP 43/44 FAUY,43.0,,False,False,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+388.0,LAP 43144,43.0,,False,True,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+389.0,LAP 43144,43.0,,False,True,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+390.0,LAP 43144,43.0,,False,True,13034.297999999999,True,True,2.921447905745135e-47,dry,dry
+391.0,,,,False,False,,False,False,,,
+392.0,,,,False,False,,False,False,,,
+393.0,,,,False,False,,False,False,,,
+394.0,,,,False,False,,False,False,,,
+395.0,,,,False,False,,False,False,,,
+396.0,RAPLAY,,,False,False,,False,False,,,
+397.0,,,,False,False,,False,False,,,
+398.0,,,,False,False,,False,False,,,
+399.0,,,,False,False,,False,False,,,
+400.0,,,,False,False,,False,False,,,
+401.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+402.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+403.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+404.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+405.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+406.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+407.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+408.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+409.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+410.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+411.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+412.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+413.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+414.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+415.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+416.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+417.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+418.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+419.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+420.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+421.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+422.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+423.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+424.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+425.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+426.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+427.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+428.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+429.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+430.0,LAP 44/44 M,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+431.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+432.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+433.0,MOET &CHA LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+434.0,LAP 4444,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+435.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+436.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+437.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+438.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+439.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+440.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+441.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+442.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+443.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+444.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+445.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+446.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+447.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+448.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+449.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+450.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+451.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+452.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+453.0,LAP 44/44,44.0,,False,False,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+454.0,LAP 44144,44.0,,False,True,13188.6945,True,True,1.8948936641825937e-49,dry,dry
+455.0,,,,False,False,,False,False,,,
+456.0,,,,False,False,,False,False,,,
+457.0,,,,False,False,,False,False,,,
+458.0,FORL World Championship -,,,False,False,,False,False,,,
+459.0,FiA)FVArocmnula) FORL World Championship -,,,False,False,,False,False,,,
+460.0,FiA)FVArocmnula) FORL World Championship -,,,False,False,,False,False,,,
+461.0,FORL World Championship -,,,False,False,,False,False,,,
+462.0,,,,False,False,,False,False,,,
+463.0,,,,False,False,,False,False,,,
+464.0,,,,False,False,,False,False,,,
+465.0,FiA)FIA Formula) World Championship ,,,False,False,,False,False,,,
+466.0,FiA)FIAForula) World Championship _,,,False,False,,False,False,,,
+467.0,World Championship -,,,False,False,,False,False,,,
+468.0,FiA)FIAFormula) World Champlonship _,,,False,False,,False,False,,,
+469.0,World Championship -,,,False,False,,False,False,,,
+470.0,FiA FIA Formulal World Championship _,,,False,False,,False,False,,,
+471.0,Fia FIA Formulal FORL World Champlonship -,,,False,False,,False,False,,,
+472.0,FORL World Championship ,,,False,False,,False,False,,,
+473.0,World Champlonship ,,,False,False,,False,False,,,
+474.0,FORL World Championship ,,,False,False,,False,False,,,
+475.0,(iA) Woriocnalapi World Champlonship  ,,,False,False,,False,False,,,
+476.0,FORL World Champlonship  ,,,False,False,,False,False,,,
+477.0,,,,False,False,,False,False,,,
+478.0,,,,False,False,,False,False,,,
+479.0,,,,False,False,,False,False,,,
+480.0,,,,False,False,,False,False,,,
+481.0,,,,False,False,,False,False,,,
+482.0,,,,False,False,,False,False,,,
+483.0,,,,False,False,,False,False,,,
+484.0,,,,False,False,,False,False,,,

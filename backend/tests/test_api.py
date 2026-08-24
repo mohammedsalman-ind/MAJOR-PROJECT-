@@ -223,7 +223,7 @@ def test_weather_features_never_produce_nan_for_any_race(client):
     fill = registry.weather_bundle.get("weather_fill")
     assert fill is not None, "bundle must carry the frozen weather fill"
 
-    from train_two_stage import weather_matrix
+    from backend.services.inference import _weather_matrix
 
     # data/ is gitignored, so a CI checkout has no manifests to walk. Skipping
     # keeps "this machine has no data" distinguishable from a real regression.
@@ -239,7 +239,7 @@ def test_weather_features_never_produce_nan_for_any_race(client):
             continue
         wx = man[["session_time_s"]].copy()
         wx["race"] = d.name
-        W = weather_matrix(wx, labels_dir=settings.labels_dir, fill=fill)
+        W = _weather_matrix(wx, labels_dir=settings.labels_dir, fill=fill)
         assert np.isfinite(W).all(), f"{d.name} produced non-finite weather features"
 
 

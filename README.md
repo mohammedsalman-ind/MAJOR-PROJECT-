@@ -1,182 +1,210 @@
 # Weather Whiplash
 
-**Reads an F1 track surface from broadcast video and tells you when to change tyres.**
+**Reads F1 track wetness from broadcast video and tells you when to change tyres.**
 
-Feed it race footage. It scores every frame for wetness, watches how that score
-moves, and calls the compound: `dry` · `damp` · `wet` · `drying` · `wetting`.
+Every frame is scored **W ∈ [0, 1]** (0 = bone dry, 1 = standing water). The *direction* that score moves drives the tyre call — a drying track and a damp track look identical in a photo; only the slope over time tells you which is which.
 
-> AI Race Month · GrandPrix — Problem Statement 02, *Live track condition detector*.
+> **Honest caveat:** The model is effectively blind to heavy rain — MAE 0.539 on `wet` frames. Only four races in the training set ran full wets. The app reports this on screen.
 
 ---
 
-## The idea in one paragraph
+## Features
 
-Track conditions flip faster than any weather report, and a team needs to know
-*right now* whether the surface is getting safer or riskier. The obvious approach
-is to classify each frame as dry, damp or wet. That approach cannot work, and
-the reason is the whole project:
+- **Live video analysis** — drop in any F1 broadcast clip; scores every frame in memory
+- **Race gallery** — 41 pre-scored races with tyre-derived ground truth
+- **Weather overlay** — FastF1 session weather (track/air temp, humidity, rainfall)
+- **Tyre analysis** — compound choices per circuit, wet/slick split
+- **Track map widget** — circuit SVG per race
+- **REST API** — documented at `/docs`
 
-> **Drying is a direction, not a look.**
-> A photo of a damp track and a photo of a drying track are *the same picture*.
-> You only know it is drying by comparing against a minute ago.
+---
 
-So the system splits in two. The image model never learns "drying" — it learns
-one number. The direction comes from watching that number move.
+## Tech Stack
 
-| part | job |
+| Layer | Technology |
 |---|---|
-| **image model** | one frame → **W**, a wetness score from 0 to 1 |
-| **state machine** | W over time → `dry/damp/wet/drying/wetting`, from W's *slope* |
+| Frontend | React 18 + Vite + Tailwind CSS v4 |
+| Backend | FastAPI + Uvicorn |
+| ML backbone | `facebook/dinov2-base` (frozen, ~330 MB, loaded from HF cache) |
+| ML head | Ridge regression (`scikit-learn`), bundled as `model/w_head.joblib` |
+| Temporal model | Custom state machine in `model/temporal.py` |
+| Video decode | PyAV |
+| Data | FastF1 timing, 41 races, 5,657 labelled frames |
+| Deployment | Docker (HF Spaces / Render) + Vercel (frontend) |
 
 ---
 
-## How it works
+## Project Structure
 
 ```
-broadcast frame  →  crop timing tower  →  DINOv2-base  →  ridge head  →  W ∈ [0,1]
-                                                                            │
-                                              tyre call  ←  state machine  ←┘
+weather-whiplash/
+│
+├── backend/                  # FastAPI inference API
+│   ├── routers/              # health, predict, races endpoints
+│   ├── services/             # model registry, inference, dataset, jobs
+│   ├── tests/                # pytest test suite (38 fast + 7 slow)
+│   ├── config.py             # all settings, overridable by env var
+│   ├── main.py               # app entry point
+│   └── schemas.py            # Pydantic request/response models
+│
+├── frontend/                 # React SPA
+│   ├── src/
+│   │   ├── components/       # UI components and widgets
+│   │   └── api.js            # API client
+│   └── package.json
+│
+├── model/                    # ML model code + trained artifacts
+│   ├── advice.py             # tyre advice from W + state
+│   ├── temporal.py           # W → dry/damp/wet/drying/wetting state machine
+│   ├── w_head.joblib         # trained ridge head (single-stage)
+│   └── w_head_weather.joblib # trained two-stage head (weather-aware)
+│
+├── scripts/
+│   └── predict.py            # CLI + helpers imported by the backend
+│
+├── data/
+│   ├── labels/               # labels_*.csv, tyre_guide.csv, audit_*.csv
+│   └── features/
+│       └── facebook__dinov2-base/
+│           ├── features.npy  # pre-computed DINOv2 embeddings (33 MB)
+│           └── index.csv     # frame index (used when no frames/ dir)
+│
+├── .env.example              # environment variable reference
+├── .gitignore
+├── Dockerfile                # two-stage: Node build → Python runtime
+├── pyproject.toml            # build config, pytest settings, ruff config
+├── requirements.txt          # Python dependencies
+└── README.md
 ```
-
-**Input** — trackside or onboard video, sampled once a second. The left 18% of
-every frame is cropped away: that is the broadcast timing tower, and in the 2022+
-layout it prints the tyre compound. A model that learned to read that column
-would have learned to read its own answer off the picture.
-
-**AI (Hugging Face)** — [`facebook/dinov2-base`](https://huggingface.co/facebook/dinov2-base)
-embeds each frame (CLS token concatenated with the mean of the patch tokens,
-1536-dim). A ridge head maps that to W. The backbone stays frozen: the wet end of
-the training data is a few dozen independent observations, and a full fine-tune
-has tens of millions of parameters to overfit them with.
-
-**Output** — a condition label per frame, a trend graph, and a tyre recommendation.
-
-### Nobody hand-labelled anything
-
-This is the part worth stealing. There is no manually annotated dataset here.
-The field's **tyre choice is already a continuous wetness estimate** — roughly
-twenty race engineers judging the same surface, every lap, and betting a race on
-being right:
-
-```
-W = (1.0 × n_wet + 0.5 × n_inter + 0.0 × n_slick) / n_running
-```
-
-Pulled straight from [FastF1](https://github.com/theOehrly/Fast-F1) timing data.
-41 races, 5,657 labelled frames, zero human annotation. Its slope is the
-drying/wetting signal.
-
-**The honest caveat:** W measures *tyre choice*, not water. They come apart. The
-opening laps of the 2022 Japanese GP were wet enough to red-flag the race and are
-labelled `damp`, because the entire field gambled on intermediates.
 
 ---
 
-## Running it
+## Environment Variables
+
+Copy `.env.example` and set values as needed. All have safe defaults.
+
+| Variable | Default | Description |
+|---|---|---|
+| `WW_MODEL` | `model/w_head.joblib` | Path to primary model bundle |
+| `WW_WEATHER_MODEL` | `model/w_head_weather.joblib` | Path to weather-aware model bundle |
+| `WW_DEVICE` | `auto` | `auto` \| `cpu` \| `cuda` |
+| `WW_BATCH_SIZE` | `32` | Embedding batch size |
+| `WW_EMBED_CACHE` | `data/features/_api_cache` | On-disk embedding cache dir |
+| `WW_EMBED_CACHE_MB` | `2048` | Max cache size (MB) |
+| `WW_MAX_UPLOAD_MB` | `600` | Max video upload size |
+| `WW_CORS` | `*,https://weather-whiplash.vercel.app,...` | Comma-separated CORS origins |
+| `VITE_API_BASE` | *(empty — proxied via Vite)* | Frontend API base URL |
+
+---
+
+## Local Setup
+
+### Prerequisites
+- Python 3.11+
+- Node 20+
+
+### Backend
 
 ```bash
+# Install dependencies (CPU torch by default)
 pip install -r requirements.txt
 
-# terminal 1 — API
-uvicorn backend.main:app --port 8000
+# For GPU (install torch first, then the rest)
+# pip install torch --index-url https://download.pytorch.org/whl/cu124
+# pip install -r requirements.txt
 
-# terminal 2 — UI
-cd frontend && npm install && npm run dev
+# Install the repo as an editable package (needed for backend.* imports)
+pip install -e .
 ```
 
-Open **http://localhost:5173** — use `localhost`, not `127.0.0.1`; Vite binds
-IPv6 first on Windows.
-
-Pick a race and hit **Analyse**. Every frame goes through the model; nothing is
-pre-baked. Or upload your own video.
+### Frontend
 
 ```bash
-pytest backend/tests              # 19 tests, ~4s
-pytest backend/tests --runslow    # +7 real-inference tests, ~40s
+cd frontend
+npm install
 ```
 
 ---
 
-## How well does it work
+## Run Commands
 
-Race-grouped 5-fold cross-validation, every frame scored out-of-fold, 5,657
-frames across 41 races. **Grouped by race** because that is the only split that
-answers the deployment question: can it read a session it has never seen?
+### Development
 
-| | |
-|---|---|
-| **MAE** | **0.168** |
-| **R²** | 0.316 |
-| baseline — always guess "dry" | 0.219 |
+```bash
+# Terminal 1 — backend (http://localhost:8000)
+uvicorn backend.main:app --reload
 
-So: real signal, and a modest amount of it — about 23% better than guessing dry.
+# Terminal 2 — frontend (http://localhost:5173, proxies /api → backend)
+cd frontend
+npm run dev
+```
 
-### Where it fails
+### Tests
 
-| state | frames | MAE |
+```bash
+# Fast suite (no GPU needed, ~16s)
+pytest
+
+# Full suite including real DINOv2 inference (~30s, needs backbone in HF cache)
+pytest --runslow
+```
+
+### Lint
+
+```bash
+ruff check .
+cd frontend && npm run lint
+```
+
+---
+
+## Deployment
+
+### Docker (HF Spaces / Render / any container host)
+
+The Dockerfile builds the React bundle in stage 1, then serves everything — API + SPA — from a single FastAPI process on port 7860.
+
+```bash
+docker build -t weather-whiplash .
+docker run -p 7860:7860 weather-whiplash
+```
+
+The container does NOT include raw video or extracted frame images (copyrighted). It ships the pre-computed DINOv2 embeddings and tyre-derived labels instead, which is everything needed to reproduce every number in the UI.
+
+### Vercel (frontend only)
+
+Deploy the `frontend/` directory. The `frontend/vercel.json` rewrites `/api/*` to the backend host.
+
+```bash
+cd frontend
+vercel deploy
+```
+
+Set `VITE_API_BASE` in Vercel environment settings if the backend is not at the default Render URL.
+
+---
+
+## API
+
+Interactive docs: `http://localhost:8000/docs`
+
+| Method | Path | Description |
 |---|---|---|
-| dry | 3113 | 0.125 |
-| damp | 1661 | 0.215 |
-| wetting | 598 | 0.151 |
-| drying | 128 | 0.222 |
-| **wet** | **157** | **0.539** |
+| `GET` | `/health` | Health check; reports model load status |
+| `GET` | `/model` | Model metadata and performance figures |
+| `GET` | `/races` | List of pre-scored races |
+| `POST` | `/predict/frames/{tag}` | Score a pre-extracted race |
+| `POST` | `/predict/video` | Upload and score a video clip |
+| `GET` | `/jobs/{job_id}` | Poll async job status |
+| `DELETE` | `/jobs/{job_id}` | Cancel a job |
+| `GET` | `/races/{tag}/truth` | Ground-truth W series |
+| `GET` | `/races/{tag}/weather` | FastF1 session weather |
+| `GET` | `/races/{tag}/tyres` | Tyre compound choices |
 
-**It is effectively blind to heavy rain.** On `wet` frames it predicts 0.43
-against a true 0.97 — worse than a constant 0.5 would be. Only four races in the
-training set ran full wets, so the top of the range is nearly empty and the model
-learned to hug the dense middle.
-
-Reframing as classification does not fix it: a 3-class variant scores 70.4%
-accuracy against a 58.3% majority baseline, but **6.8% recall on the wet class**.
-The limit is the data, not the loss function.
-
-Read it as: **reliable on dry, coin-flip on damp, blind to wet.** The app says
-this on screen rather than hiding it.
+**W** is a float in [0, 1]. **State** is one of `dry`, `damp`, `wet`, `drying`, `wetting`.
 
 ---
 
-## Layout
+## Licence
 
-```
-backend/     FastAPI inference API + 26 tests
-frontend/    React + Vite UI
-model/
-  temporal.py    the state machine — W over time → condition
-  advice.py      the tyre call
-  w_head.joblib  trained ridge head
-scripts/     data pipeline: labels, OCR alignment, extraction, training
-data/labels/ tyre-derived ground truth, 41 races
-CONTEXT.md   full engineering log — every decision, measurement and known bug
-WHATS_LEFT.md open work
-```
-
-Two rules the codebase enforces:
-
-**The state machine has exactly one implementation.** `model/temporal.py` is
-called by both the label generator and the live pipeline, so when a prediction
-disagrees with reality that is the model being wrong — not two copies of the
-logic having drifted apart. `model/advice.py` sits beside it for the same reason:
-the tyre call is computed server-side and never in the browser.
-
-**Reported accuracy is the unfiltered figure.** The model bundle carries its own
-`cv_mae` of 0.1692, measured on the shot-filtered subset it trained on. The API
-publishes 0.1677 instead — the number for arbitrary frames. There is a test that
-fails if that ever regresses.
-
----
-
-## Hugging Face
-
-- **Model used in the build:** [`facebook/dinov2-base`](https://huggingface.co/facebook/dinov2-base) as the frozen vision backbone.
-- **Published to the Hub:** the 5,657-frame embedding dataset with tyre-derived
-  labels, and the trained W head, each with a full card documenting method,
-  class imbalance and known label risks. `scripts/push_to_hub.py` builds and
-  uploads both.
-
----
-
-## Credits
-
-Broadcast footage © Formula One Management, used here for non-commercial
-research. Timing and tyre data via FastF1. Not affiliated with or endorsed by
-Formula 1, the FIA, or any team.
+[Apache 2.0](LICENSE). Broadcast footage © Formula One Management, used for non-commercial research. Not affiliated with or endorsed by Formula 1, the FIA, or any team.

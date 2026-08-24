@@ -9,6 +9,12 @@ derive_temporal returns a dict of columns (not a DataFrame), and two of those
 columns are plain Python lists. Handle it as a dict.
 """
 
+# The three weather features the two-stage head was trained on.
+# Must match the columns recorded in the bundle's `weather_cols` key.
+# Originally defined in scripts/train_two_stage.py; copied here so the backend
+# has no runtime dependency on training scripts.
+_WEATHER_COLS_MODEL = ["Rainfall", "TrackTemp", "Humidity"]
+
 import math
 from pathlib import Path
 
@@ -65,6 +71,45 @@ def _summarise(W, times, interval_s, states=None, truth=None):
 # the same reason -- if the two disagreed, the model would be trained on one
 # definition of "contiguous" and scored on another.
 BLOCK_GAP_S = 2.0
+
+
+def _weather_matrix(idx, labels_dir, fill):
+    """
+    Per-frame weather joined to each frame's session_time by nearest sample.
+
+    `fill` MUST be the frozen preprocessing statistic from the model bundle,
+    not recomputed from the race being scored -- 2021 Belgian has a rainfall
+    flag and no temperatures, so its own median is NaN, which propagates into
+    the gate and raises `Input X contains NaN`.
+
+    Ported verbatim from scripts/train_two_stage.py so the column order and
+    imputation cannot drift from what the head was fitted on.
+    """
+    import pandas as pd  # already imported at module level, but kept explicit
+
+    rows = []
+    for race, g in idx.groupby("race", sort=False):
+        path = labels_dir / f"labels_{race}.csv"
+        if not path.exists():
+            rows.append(pd.DataFrame(np.nan, index=g.index,
+                                     columns=_WEATHER_COLS_MODEL))
+            continue
+        w = pd.read_csv(path)
+        if "Rainfall" in w:
+            w["Rainfall"] = (w["Rainfall"].astype(str).str.strip().str.lower()
+                             .map({"true": 1.0, "false": 0.0}))
+        for c in _WEATHER_COLS_MODEL:
+            w[c] = pd.to_numeric(w.get(c), errors="coerce")
+        w = (w[["session_time_s"] + _WEATHER_COLS_MODEL]
+             .dropna(subset=["session_time_s"]).sort_values("session_time_s"))
+        m = pd.merge_asof(
+            g[["session_time_s"]].sort_values("session_time_s").reset_index(),
+            w, on="session_time_s", direction="nearest")
+        rows.append(m.set_index("index")[_WEATHER_COLS_MODEL])
+    W = pd.concat(rows).reindex(idx.index)
+    if not isinstance(fill, (pd.Series, dict)):
+        fill = dict(zip(_WEATHER_COLS_MODEL, fill))
+    return W.fillna(fill).fillna(0.0).to_numpy(dtype=float)
 
 
 def _contiguous_runs(times, gap_s=BLOCK_GAP_S):
@@ -362,10 +407,9 @@ def analyze_frames_dir(tag: str, mode: str, progress=None) -> dict:
     weather = None
     if registry.weather_head_loaded and man is not None and "session_time_s" in man:
         try:
-            from train_two_stage import weather_matrix
             wx = man[["session_time_s"]].copy()
             wx["race"] = tag
-            weather = weather_matrix(
+            weather = _weather_matrix(
                 wx, labels_dir=settings.labels_dir,
                 # The fill is frozen in the bundle. Recomputing it here would take
                 # the median of ONE race, and for 2021 Belgian -- a rain flag and

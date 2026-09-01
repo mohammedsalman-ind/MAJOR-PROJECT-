@@ -3,7 +3,7 @@
 #     pip install torch --index-url https://download.pytorch.org/whl/cu124
 # then `pip install -r requirements.txt` for the rest. Verify with
 #     python -c "import torch; print(torch.cuda.is_available())"
-fastf1>=3.8
+fastf1>=3.8.3
 pandas
 numpy
 matplotlib
